@@ -25,7 +25,7 @@ function shuffledOrder(length: number, seed: number) {
   return order;
 }
 
-const ORDER = shuffledOrder(GALLERY.length, 20261205);
+const ORDER = shuffledOrder(GALLERY.length, 42);
 
 export default function Gallery({ dict }: { dict: Dictionary["gallery"] }) {
   const [visible, setVisible] = useState(PAGE);

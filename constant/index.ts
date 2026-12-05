@@ -119,6 +119,17 @@ export const SELF_DRIVE_CARS: Car[] = [
       { type: "manual", price: 300000, hours: 24 },
     ],
   },
+  {
+    key: "innova",
+    name: "Toyota Innova",
+    image: "/images/cars/innova.webp",
+    price: 450000,
+    capacity: 7,
+    options: [
+      { type: "automatic", price: 450000, hours: 24 },
+      { type: "manual", price: 450000, hours: 24 },
+    ],
+  },
 ];
 
 const CHARTER = [

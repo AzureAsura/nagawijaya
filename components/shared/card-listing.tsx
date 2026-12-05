@@ -63,18 +63,18 @@ export default function CardListing({
           <span className="text-[4.2cqw]">{dict.perDay}</span>
         </p>
         <div className="mt-[5.3cqw] h-[0.45cqw] w-[44cqw] bg-[#161616]" />
-        <ul className="mt-[5.3cqw] w-full text-[4.4cqw] leading-[7cqw]">
+        <ul className="mt-[5.3cqw] w-full text-[4.2cqw] leading-[6.6cqw]">
           {car.options.map((o) => (
             <li
               key={`${o.type}-${o.hours}`}
-              className="border-b border-[#161616]/20 py-[3.5cqw]"
+              className="whitespace-nowrap border-b border-[#161616]/20 py-[3.5cqw]"
             >
               <span className="font-heading">{dict.options[o.type]} : </span>
               Rp {rupiah(o.price)} /{" "}
               {dict.hours.replace("{n}", String(o.hours))}
             </li>
           ))}
-          <li className="border-b border-[#161616]/20 py-[3.5cqw]">
+          <li className="whitespace-nowrap border-b border-[#161616]/20 py-[3.5cqw]">
             <span className="font-heading">{dict.capacity} : </span>
             {car.capacity} {dict.people}
           </li>

@@ -239,7 +239,7 @@ export const id: Dictionary = {
         title: "Sewa Innova Bali dengan Sopir/Supir 2026 | Naga Wijaya",
         desc: "Sewa Toyota Innova di Bali dengan sopir: Rp {from} untuk full day (maks 10 jam). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
         intro:
-          "Toyota Innova adalah MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa. Sewa dengan sopir untuk antar jemput bandara dan tur sehari penuh di Bali, tanpa pusing soal macet, parkir, atau arah jalan.",
+          "Toyota Innova adalah MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa. Sewa dengan sopir untuk antar jemput bandara dan tur sehari penuh di Bali, tanpa pusing soal macet, parkir, atau arah jalan. Tersedia juga lepas kunci Rp 450.000 per hari.",
         best: "Cocok untuk keluarga dan rombongan hingga {capacity} orang beserta bagasi.",
       },
       hiace: {
@@ -435,7 +435,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Mobil di Bali per Hari?",
         answer:
-          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova Rp 800.000 dan Toyota Hiace Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
+          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova lepas kunci Rp 450.000 per hari, atau dengan sopir Rp 800.000 per full day (maks 10 jam). Toyota Hiace dengan sopir Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
       },
       {
         question: "Bagaimana Cara Memesan?",
@@ -484,7 +484,7 @@ export const id: Dictionary = {
       {
         question: "Mobil Apa Saja yang Bisa Disewa di Bali?",
         answer:
-          "Kami menyewakan Toyota Avanza, Daihatsu Xenia, dan Suzuki APV, baik lepas kunci maupun dengan sopir. Toyota Innova dan Toyota Hiace tersedia dengan sopir untuk rombongan lebih besar.",
+          "Kami menyewakan Toyota Avanza, Daihatsu Xenia, dan Suzuki APV, baik lepas kunci maupun dengan sopir. Toyota Innova tersedia lepas kunci maupun dengan sopir, sedangkan Toyota Hiace hanya dengan sopir, untuk rombongan lebih besar.",
       },
       {
         question: "Lebih Baik Lepas Kunci atau Dengan Sopir di Bali?",

@@ -235,7 +235,7 @@ export const en: Dictionary = {
         title: "Toyota Innova Rental Bali With Driver 2026 | Naga Wijaya",
         desc: "Rent a Toyota Innova in Bali with a driver: Rp {from} for a full day (max 10 hours). Seats {capacity}, airport pickup, WhatsApp 24/7.",
         intro:
-          "The Toyota Innova is a roomy, comfortable MPV for families or groups who want more space. Rent it with a driver for airport pickups and full day tours around Bali, without worrying about traffic, parking, or directions.",
+          "The Toyota Innova is a roomy, comfortable MPV for families or groups who want more space. Rent it with a driver for airport pickups and full day tours around Bali, without worrying about traffic, parking, or directions. Also available self drive at Rp 450,000 per day.",
         best: "Best for families and groups of up to {capacity} people with luggage.",
       },
       hiace: {
@@ -431,7 +431,7 @@ export const en: Dictionary = {
       {
         question: "How Much Does a Car Rental in Bali Cost per Day?",
         answer:
-          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 800,000 and the Toyota Hiace is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
+          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 450,000 per day self drive, or Rp 800,000 per full day with a driver (max 10 hours). The Toyota Hiace with a driver is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
       },
       {
         question: "How Do I Book?",
@@ -480,7 +480,7 @@ export const en: Dictionary = {
       {
         question: "Which Cars Can I Rent in Bali?",
         answer:
-          "We rent the Toyota Avanza, Daihatsu Xenia, and Suzuki APV, both self drive and with a driver. The Toyota Innova and Toyota Hiace are available with a driver for larger groups.",
+          "We rent the Toyota Avanza, Daihatsu Xenia, and Suzuki APV, both self drive and with a driver. The Toyota Innova is available self drive and with a driver, while the Toyota Hiace is with a driver only, for larger groups.",
       },
       {
         question: "Self Drive or With Driver, Which Is Better in Bali?",

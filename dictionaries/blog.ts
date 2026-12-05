@@ -260,7 +260,7 @@ const en: BlogContent = {
         {
           h: "Toyota Innova",
           p: [
-            "Seats up to 7 people. A roomy, comfortable MPV for families or groups who want more space on long days. Available with a driver as a full day rental (max 10 hours).",
+            "Seats up to 7 people. A roomy, comfortable MPV for families or groups who want more space on long days. Available with a driver as a full day rental (max 10 hours), and self drive from Rp 450,000 per day.",
           ],
         },
         {
@@ -517,7 +517,7 @@ const id: BlogContent = {
         {
           h: "Toyota Innova",
           p: [
-            "Muat hingga 7 orang. MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa di perjalanan panjang. Tersedia dengan sopir untuk sewa full day (maks 10 jam).",
+            "Muat hingga 7 orang. MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa di perjalanan panjang. Tersedia dengan sopir untuk sewa full day (maks 10 jam), dan lepas kunci mulai Rp 450.000 per hari.",
           ],
         },
         {
