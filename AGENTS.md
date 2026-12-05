@@ -65,3 +65,8 @@ Before the final response, run one reporting pass. If candidates remain, from th
 - Public images and videos are served with `Cache-Control: immutable` (`next.config.ts`): rename a file when its content changes.
 - Do not animate opacity on above-the-fold hero content (hurts LCP); keep Lighthouse mobile Performance >= 95, Accessibility/Best Practices/SEO = 100.
 - `GOOGLE_SITE_VERIFICATION` env var holds the Search Console token.
+
+## Price list (ALWAYS follow)
+
+- With-driver prices come from the client's 2026 sheet (Price 2026 column) plus Rp 100.000; the promo column is never shown. "12 hours" is shown as "10 hours all in". Data: `PRICE_LIST` in `constant/index.ts`; copy: `prices` in the dictionaries (row order must match `prices` order).
+- Full price page: `/[lang]/[car]` with slug `PRICE_LIST_SLUG`; listing cards link to it.

@@ -5,12 +5,14 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import CardListing from "@/components/shared/card-listing";
 import Container from "@/components/shared/container";
+import PriceList from "@/components/PriceList";
 import ModelJsonLd from "@/components/shared/model-json-ld";
 import WhatsappFloat from "@/components/shared/whatsapp-float";
 import {
   BRAND,
   CAR_KEYS,
   CAR_SLUGS,
+  PRICE_LIST_SLUG,
   WHATSAPP_NUMBER,
   WITH_DRIVER_CARS,
   type CarKey,
@@ -20,9 +22,10 @@ import { LOCALES, getDictionary, hasLocale, type Locale } from "@/dictionaries";
 export const instant = false;
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((lang) =>
-    CAR_KEYS.map((key) => ({ lang, car: CAR_SLUGS[key][lang] })),
-  );
+  return LOCALES.flatMap((lang) => [
+    { lang, car: PRICE_LIST_SLUG[lang] },
+    ...CAR_KEYS.map((key) => ({ lang, car: CAR_SLUGS[key][lang] })),
+  ]);
 }
 
 function findKey(lang: Locale, slug: string) {
@@ -59,6 +62,34 @@ export async function generateMetadata({
 }: PageProps<"/[lang]/[car]">): Promise<Metadata> {
   const { lang, car: slug } = await params;
   if (!hasLocale(lang)) notFound();
+  if (slug === PRICE_LIST_SLUG[lang]) {
+    const p = getDictionary(lang).prices;
+    return {
+      title: p.title,
+      description: p.description,
+      alternates: {
+        canonical: `/${lang}/${slug}`,
+        languages: {
+          en: `/en/${PRICE_LIST_SLUG.en}`,
+          id: `/id/${PRICE_LIST_SLUG.id}`,
+          "x-default": `/en/${PRICE_LIST_SLUG.en}`,
+        },
+      },
+      openGraph: {
+        type: "website",
+        siteName: BRAND,
+        title: p.title,
+        description: p.description,
+        url: `/${lang}/${slug}`,
+        locale: getDictionary(lang).ogLocale,
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: p.title,
+        description: p.description,
+      },
+    };
+  }
   const key = findKey(lang, slug);
   if (!key) notFound();
   const dict = getDictionary(lang);
@@ -97,6 +128,7 @@ export async function generateMetadata({
 export default async function CarPage({ params }: PageProps<"/[lang]/[car]">) {
   const { lang, car: slug } = await params;
   if (!hasLocale(lang)) notFound();
+  if (slug === PRICE_LIST_SLUG[lang]) return <PriceList lang={lang} />;
   const key = findKey(lang, slug);
   if (!key) notFound();
 

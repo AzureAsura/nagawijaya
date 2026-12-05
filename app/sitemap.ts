@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { CAR_KEYS, CAR_SLUGS, SITE_URL } from "@/constant";
+import { CAR_KEYS, CAR_SLUGS, PRICE_LIST_SLUG, SITE_URL } from "@/constant";
 import { BLOG } from "@/dictionaries/blog";
 
 const LAST_MODIFIED = "2026-12-05";
@@ -32,6 +32,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
+  const prices = (["id", "en"] as const).map((lang) => ({
+    url: `${SITE_URL}/${lang}/${PRICE_LIST_SLUG[lang]}`,
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+    alternates: {
+      languages: {
+        en: `${SITE_URL}/en/${PRICE_LIST_SLUG.en}`,
+        id: `${SITE_URL}/id/${PRICE_LIST_SLUG.id}`,
+        "x-default": `${SITE_URL}/en/${PRICE_LIST_SLUG.en}`,
+      },
+    },
+  }));
   const blogIndex = (["id", "en"] as const).map((lang) => ({
     url: `${SITE_URL}/${lang}/blog`,
     lastModified: LAST_MODIFIED,
@@ -64,5 +77,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       };
     }),
   );
-  return [...home, ...cars, ...blogIndex, ...posts];
+  return [...home, ...prices, ...cars, ...blogIndex, ...posts];
 }

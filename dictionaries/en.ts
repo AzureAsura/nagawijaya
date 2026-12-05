@@ -32,6 +32,7 @@ export const en: Dictionary = {
     book: "Book Now",
     openMenu: "Open menu",
     closeMenu: "Close menu",
+    prices: "Full Prices",
     language: "Language",
   },
   hero: {
@@ -54,62 +55,10 @@ export const en: Dictionary = {
     options: {
       automatic: "Self Drive Automatic",
       manual: "Self Drive Manual",
-      fdTour10: "FD Tour (Max)",
-      fdTour10Far: "FD Tour All In (Max)",
-      hdTour: "HD Tour (Max)",
-      fdTour: "FD Tour (Max)",
-    },
-    tours: {
-      hdTour: {
-        title: "Half Day tour, up to 6 hours. Choose one:",
-        items: [
-          "Uluwatu and Kecak",
-          "Denpasar city tour",
-          "Tanah Lot",
-          "Ubud tour (art, Bali Bird Park, Bali Zoo, swing)",
-          "Mengwi and Alas Kedaton",
-        ],
-      },
-      fdTour: {
-        title: "Full Day tour, up to 8 hours. Choose one:",
-        items: [
-          "Ubud art and market, Goa Gajah, Tirta Empul",
-          "Airport transfer plus Uluwatu or Tanah Lot tour",
-        ],
-      },
-      fdTour10: {
-        title:
-          "Full Day tour, up to 10 hours, 3 objects (nearby area). Choose one:",
-        items: [
-          "Mengwi, Alas Kedaton, Tanah Lot",
-          "Barong, Kintamani tour (Celuk, Ubud, Goa Gajah, Tirta Empul)",
-          "Kintamani, Tegenungan, swing or Ubud market",
-          "Swing, Tegalalang, Monkey Forest",
-          "GWK, Uluwatu, Kecak, dinner",
-          "Tukad Cepung, Tibumana",
-          "Bali Safari, Bali Zoo or Bali Bird Park",
-          "Bedugul, Jatiluwih, Batukaru",
-          "Kintamani, Besakih",
-          "Besakih, Tenganan",
-          "Besakih, Kertha Gosa, Goa Lawah",
-          "Airport transfer, Uluwatu, Kecak, dinner",
-        ],
-      },
-      fdTour10Far: {
-        title:
-          "Full Day tour, up to 10 hours all in, up to 5 objects (farther area). Choose one:",
-        items: [
-          "Bedugul, Jatiluwih, Batukaru, Tanah Lot",
-          "Bedugul, Mengwi, Kedaton, Tanah Lot",
-          "Ulun Danu, Handara Gate, Banyumala, Wanagiri",
-          "Bedugul, Git Git, Tanah Lot",
-          "Lempuyang Temple, Tirta Gangga",
-          "Monkey Forest, Ubud market, Tegenungan, Kintamani, Tegalalang or swing",
-          "Bedugul, Singaraja, Pupuan",
-          "Kintamani, Singaraja, Bedugul (circle tour)",
-          "Karangasem, East Bali tour, Lempuyang, Tirta Gangga",
-        ],
-      },
+      fdTour10: "Full Day (Max)",
+      fdTour10Far: "Full Day All In (Max)",
+      hdTour: "Half Day (Max)",
+      fdTour: "Full Day (Max)",
     },
     hours: "{n} Hours",
     perDay: "/ Day",
@@ -292,12 +241,141 @@ export const en: Dictionary = {
       },
     ],
   },
+  prices: {
+    nav: "Full Prices",
+    title: "Bali Car Rental Prices 2026 With Driver | Naga Wijaya",
+    description:
+      "Full 2026 price list for Bali car rental with driver: airport transfers, half day and full day tours, car charter, Bali round trip and Java overland. Avanza, Xenia, APV.",
+    h1: "Bali Car Rental Prices 2026 With Driver",
+    intro:
+      "Complete 2026 price list for renting an Avanza, Xenia or APV with a driver in Bali: airport and harbour transfers, half day and full day tours, car charter, and long trips. Prices are in rupiah per car, not per person.",
+    breadcrumb: "Breadcrumb",
+    home: "Home",
+    colDescription: "Description",
+    colPrice: "Price 2026",
+    notesTitle: "Notes",
+    seeAll: "See full price list",
+    book: "Book Via Whatsapp",
+    bookMessage: "Hello, I would like to book a car with a driver in Bali",
+    carsTitle: "Our cars",
+    notes: [
+      "Prices include the car, fuel, driver, and the airport entrance ticket.",
+      "Prices do not include attraction entrance tickets, toll fees, and ferry crossing fees.",
+      "Cancellation after the car is on standby at our office is charged 25%.",
+      "Cancellation after the car is on standby at the airport, hotel or pick-up point is charged 50%.",
+      "Prices are valid for 2026.",
+    ],
+    groups: {
+      transfer: {
+        title: "Airport / Harbour Transfer (one way)",
+        rows: [
+          "Airport to hotel (Kuta, Legian, Seminyak)",
+          "Airport to hotel (Sanur, Canggu, Jimbaran, Nusa Dua)",
+          "Airport to hotel (Ubud, Kedewatan, Ungasan, Uluwatu)",
+          "Airport to hotel (Payangan, Tegalalang, Tanah Lot)",
+          "Airport to hotel (Candidasa, Padang Bai, Sidemen, Belayu, Puri Taman Sari)",
+          "Airport to hotel (Lovina, Gilimanuk, Pemuteran, Amed, Tembok)",
+          "Transfer to Ketapang",
+          "Airport transfer with spa (south Bali hotel area)",
+          "Airport transfer + HD tour Uluwatu or Tanah Lot, 8 hours (south Bali hotel area)",
+          "Airport transfer + Uluwatu, Kecak, dinner, 10 hours (south Bali hotel area)",
+        ],
+      },
+      hotel: {
+        title: "Transfer Between Hotels + Single Service",
+        rows: [
+          "Hotel transfer (Kuta, Seminyak, Nusa Dua, Jimbaran) with lunch",
+          "Hotel transfer (Ubud, Canggu, Kerobokan) with lunch",
+          "Hotel transfer (all areas: Sanur, Kuta, Seminyak, Ubud, Nusa Dua, Canggu) with dinner",
+        ],
+      },
+      activity: {
+        title: "Return Transfer for a Single Activity",
+        rows: [
+          "Spa treatment (Kuta, Sanur, Jimbaran, Nusa Dua area)",
+          "Watersport (Tanjung Benoa, surfing lesson Kuta, Waterbom Kuta)",
+          "Dinner or romantic dinner (Kuta, Sanur, Jimbaran, Nusa Dua area)",
+          "Devdan Show (entertainment in Nusa Dua area, Tanjung Benoa area)",
+        ],
+      },
+      hdTour: {
+        title: "HD Tour (Half Day), Maximum 6 Hours",
+        rows: [
+          "Uluwatu tour / Uluwatu + Kecak",
+          "Denpasar city tour",
+          "Tanah Lot tour",
+          "Ubud tour (Ubud art / Bali Bird Park / Bali Zoo / swing only)",
+          "Mengwi, Alas Kedaton",
+          "Uluwatu Kecak dinner at Jimbaran or Kuta area",
+        ],
+      },
+      fdTour8: {
+        title: "FD Tour (Full Day), Maximum 8 Hours",
+        rows: [
+          "Ubud art and Tampaksiring tour (Celuk, Ubud central or market, Goa Gajah, Tirta Empul)",
+          "Airport transfer + HD tour Uluwatu or Tanah Lot (8 hours)",
+        ],
+      },
+      fdTour10: {
+        title: "FD Tour 10 Hours (3 objects or maximum 4 objects, nearby area)",
+        rows: [
+          "Mengwi, Alas Kedaton, Tanah Lot",
+          "Barong, Kintamani tour (Barong, Celuk, Ubud, Goa Gajah, Tirta Empul, Kintamani)",
+          "Kintamani, Tegenungan, swing or Ubud market",
+          "Kintamani, Ubud, Tegalalang, Tegenungan",
+          "Swing, Tegalalang, Monkey Forest",
+          "GWK, Uluwatu, Kecak, dinner",
+          "Tukad Cepung, Tibumana",
+          "Jungle hopper Bali Safari / FD Bali Zoo / Bali Bird Park / similar",
+          "Bedugul, Jatiluwih, Batukaru",
+          "Kintamani, Besakih tour",
+          "Besakih, Tenganan tour",
+          "Besakih, Kertha Gosa, Goa Lawah",
+          "Airport transfer + Uluwatu, Kecak, dinner (10 hours)",
+          "FD tour 10 hours + dinner",
+        ],
+      },
+      fdTour10Far: {
+        title:
+          "FD Tour 10 Hours All In (4 objects or maximum 5 objects, farther area)",
+        rows: [
+          "Bedugul, Jatiluwih, Batukaru, Tanah Lot",
+          "Bedugul, Mengwi, Kedaton, Tanah Lot",
+          "Ulun Danu, Handara Gate, Banyumala, Wanagiri",
+          "Bedugul, Git Git, Tanah Lot",
+          "Lempuyang Temple, Tirta Gangga",
+          "Monkey Forest, Ubud market, Tegenungan, Kintamani, Tegalalang / swing",
+          "Bedugul, Singaraja, Pupuan",
+          "Bedugul, Singaraja, Tanah Lot / Banyumala, Wanagiri",
+          "Kintamani, Singaraja, Bedugul (circle tours) / Kintamani swing waterfall (complete)",
+          "Karangasem, East Bali tours / Lempuyang / Tirta Gangga",
+          "FD tour 10 hours all in + dinner",
+        ],
+      },
+      charter: {
+        title: "Car Charter",
+        rows: [
+          "Half day (max 6 hours)",
+          "Full day (max 8 hours)",
+          "Full day (max 10 hours)",
+          "Full day all in (max 10 hours)",
+        ],
+      },
+      roundTrip: {
+        title: "Bali Round Trip and Java Overland",
+        rows: [
+          "Overnight / Bali round trip (driver allowance included)",
+          "Java overland (driver allowance included)",
+        ],
+      },
+    },
+  },
   terms: {
     title: "Self Drive Rental Terms & Conditions",
     intro:
       "Please read the following self drive rental terms and conditions carefully before making a booking:",
     items: [
-      "Self drive cars may only be used within the island of Bali. Taking the car off the island is strictly not allowed.",
+      "Self drive cars may only be used within the island of Bali. Taking a self drive car off the island is strictly not allowed.",
       "Minimum rental period is 2 days.",
       "A deposit of Rp 100,000 is required to confirm your booking and to prevent fake or irresponsible bookings.",
       "The remaining balance (minus the deposit already transferred) must be paid when the car is handed over.",
@@ -361,7 +439,8 @@ export const en: Dictionary = {
       },
       {
         question: "Can I Take the Car Outside Bali?",
-        answer: "No. The car may only be used within the island of Bali.",
+        answer:
+          "Self drive cars may only be used within the island of Bali. With a driver, we also offer Bali round trips and Java overland trips (driver allowance included), see the full price list.",
       },
       {
         question: "Which Cars Can I Rent in Bali?",

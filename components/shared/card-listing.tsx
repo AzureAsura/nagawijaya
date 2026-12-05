@@ -11,12 +11,16 @@ export default function CardListing({
   index,
   dict,
   href,
+  pricesHref,
+  pricesLabel,
   as: Heading = "h3",
 }: {
   car: Car;
   index: number;
   dict: Dictionary["pricelist"];
   href?: string;
+  pricesHref?: string;
+  pricesLabel?: string;
   as?: "h2" | "h3";
 }) {
   const rupiah = (n: number) => n.toLocaleString(dict.numberLocale);
@@ -68,18 +72,6 @@ export default function CardListing({
               <span className="font-heading">{dict.options[o.type]} : </span>
               Rp {rupiah(o.price)} /{" "}
               {dict.hours.replace("{n}", String(o.hours))}
-              {(o.type === "hdTour" || o.type === "fdTour") && (
-                <details className="mt-[1.5cqw] text-[3.8cqw] leading-[5.6cqw]">
-                  <summary className="cursor-pointer text-[#b4532a]">
-                    {dict.tours[o.type].title}
-                  </summary>
-                  <ul className="mt-[1.5cqw] list-disc pl-[5cqw]">
-                    {dict.tours[o.type].items.map((t) => (
-                      <li key={t}>{t}</li>
-                    ))}
-                  </ul>
-                </details>
-              )}
             </li>
           ))}
           <li className="border-b border-[#161616]/20 py-[3.5cqw]">
@@ -87,6 +79,14 @@ export default function CardListing({
             {car.capacity} {dict.people}
           </li>
         </ul>
+        {pricesHref && pricesLabel && (
+          <a
+            href={pricesHref}
+            className="mt-[5cqw] text-[4.2cqw] leading-none text-[#b4532a] underline underline-offset-4"
+          >
+            {pricesLabel}
+          </a>
+        )}
         <a
           href={`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`}
           target="_blank"

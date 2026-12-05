@@ -38,6 +38,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         cars={WITH_DRIVER_CARS}
         dict={dict.pricelist}
         lang={lang}
+        pricesLabel={dict.prices.seeAll}
       />
       <About dict={dict.about} />
       <Gallery dict={dict.gallery} />

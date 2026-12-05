@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { HiBars3, HiXMark } from "react-icons/hi2";
-import { BRAND, NAV_HREFS, WHATSAPP_NUMBER } from "@/constant";
+import { BRAND, NAV_HREFS, PRICE_LIST_SLUG, WHATSAPP_NUMBER } from "@/constant";
 import type { Dictionary, Locale } from "@/dictionaries";
 import Container from "./shared/container";
 import LangSwitcher from "./shared/lang-switcher";
@@ -24,7 +24,10 @@ export default function Navbar({
     label,
     href: `${base}${NAV_HREFS[i]}`,
   }));
-  links.push({ label: "Blog", href: `/${lang}/blog` });
+  links.push(
+    { label: dict.prices, href: `/${lang}/${PRICE_LIST_SLUG[lang]}` },
+    { label: "Blog", href: `/${lang}/blog` },
+  );
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 

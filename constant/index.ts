@@ -27,6 +27,52 @@ export const CAR_SLUGS: Record<CarKey, { en: string; id: string }> = {
 
 export const CAR_KEYS = Object.keys(CAR_SLUGS) as CarKey[];
 
+export const PRICE_LIST_SLUG = {
+  en: "bali-car-rental-prices-2026",
+  id: "harga-sewa-mobil-bali-2026",
+};
+
+export type PriceGroupKey =
+  | "transfer"
+  | "hotel"
+  | "activity"
+  | "hdTour"
+  | "fdTour8"
+  | "fdTour10"
+  | "fdTour10Far"
+  | "charter"
+  | "roundTrip";
+
+export const PRICE_LIST: { key: PriceGroupKey; prices: number[] }[] = [
+  {
+    key: "transfer",
+    prices: [
+      245000, 245000, 305000, 375000, 430000, 600000, 750000, 450000, 500000,
+      540000,
+    ],
+  },
+  { key: "hotel", prices: [350000, 430000, 500000] },
+  { key: "activity", prices: [350000, 350000, 350000, 350000] },
+  { key: "hdTour", prices: [430000, 430000, 430000, 430000, 430000, 430000] },
+  { key: "fdTour8", prices: [500000, 500000] },
+  {
+    key: "fdTour10",
+    prices: [
+      540000, 540000, 540000, 540000, 540000, 540000, 540000, 540000, 540000,
+      540000, 540000, 540000, 540000, 650000,
+    ],
+  },
+  {
+    key: "fdTour10Far",
+    prices: [
+      600000, 600000, 600000, 600000, 600000, 600000, 600000, 600000, 600000,
+      600000, 750000,
+    ],
+  },
+  { key: "charter", prices: [430000, 500000, 540000, 600000] },
+  { key: "roundTrip", prices: [700000, 850000] },
+];
+
 export const WHATSAPP_NUMBER = "6281339730648";
 
 export const HERO_IMAGE = {

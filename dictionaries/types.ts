@@ -19,16 +19,13 @@ export type Dictionary = {
     openMenu: string;
     closeMenu: string;
     language: string;
+    prices: string;
   };
   hero: { title: string; subtitle: string; imageAlt: string };
   pricelist: {
     selfDrive: { title: string; description: string };
     withDriver: { title: string; description: string };
     options: Record<OptionType, string>;
-    tours: Record<
-      "hdTour" | "fdTour" | "fdTour10" | "fdTour10Far",
-      { title: string; items: string[] }
-    >;
     hours: string;
     perDay: string;
     capacity: string;
@@ -89,6 +86,35 @@ export type Dictionary = {
       }
     >;
     faq: { question: string; answer: string }[];
+  };
+  prices: {
+    nav: string;
+    title: string;
+    description: string;
+    h1: string;
+    intro: string;
+    breadcrumb: string;
+    home: string;
+    colDescription: string;
+    colPrice: string;
+    notesTitle: string;
+    notes: string[];
+    seeAll: string;
+    book: string;
+    bookMessage: string;
+    carsTitle: string;
+    groups: Record<
+      | "transfer"
+      | "hotel"
+      | "activity"
+      | "hdTour"
+      | "fdTour8"
+      | "fdTour10"
+      | "fdTour10Far"
+      | "charter"
+      | "roundTrip",
+      { title: string; rows: string[] }
+    >;
   };
   terms: { title: string; intro: string; items: string[] };
   faq: { title: string; items: { question: string; answer: string }[] };
