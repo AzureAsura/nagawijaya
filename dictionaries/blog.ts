@@ -231,12 +231,12 @@ const en: BlogContent = {
       description:
         "Compare Toyota Avanza, Daihatsu Xenia and Suzuki APV for a Bali holiday: capacity, group size and what each car is best for.",
       date: DATE,
-      cars: ["avanza", "xenia", "apv"],
+      cars: ["avanza", "xenia", "apv", "innova", "hiace"],
       sections: [
         {
-          h: "The three cars we rent",
+          h: "The cars we rent",
           p: [
-            "We rent three family cars in Bali: the Toyota Avanza, the Daihatsu Xenia and the Suzuki APV. All three are available with a driver, and the rates are shown on each model page.",
+            "We rent family cars in Bali: the Toyota Avanza, the Daihatsu Xenia and the Suzuki APV, plus the Toyota Innova and the Toyota Hiace for larger groups. All are available with a driver, and the rates are shown on each model page.",
           ],
         },
         {
@@ -258,14 +258,27 @@ const en: BlogContent = {
           ],
         },
         {
+          h: "Toyota Innova",
+          p: [
+            "Seats up to 7 people. A roomy, comfortable MPV for families or groups who want more space on long days. Available with a driver as a full day rental (max 10 hours).",
+          ],
+        },
+        {
+          h: "Toyota Hiace",
+          p: [
+            "Seats up to 14 people. A minibus for large groups, such as big families or friends traveling together, so everyone rides in one vehicle. Available with a driver as a full day rental (max 10 hours).",
+          ],
+        },
+        {
           h: "How to choose",
           list: [
             "1 to 4 people with normal luggage: Avanza or Xenia.",
             "5 to 6 people: Avanza or Xenia, or the APV if you carry more bags.",
-            "6 to 7 people or lots of luggage: APV.",
+            "6 to 7 people or lots of luggage: APV or Innova.",
+            "8 to 14 people: Hiace.",
           ],
           p: [
-            "Not sure? Tell us your group size and we will recommend a car. Rates are the same across the three cars for the with driver options listed on the site.",
+            "Not sure? Tell us your group size and we will recommend a car. Rates are the same across the Avanza, Xenia and APV for the with driver options listed on the site. The Innova and Hiace have their own full day rates.",
           ],
         },
       ],
@@ -475,12 +488,12 @@ const id: BlogContent = {
       description:
         "Bandingkan Toyota Avanza, Daihatsu Xenia, dan Suzuki APV untuk liburan di Bali: kapasitas, ukuran rombongan, dan cocok untuk apa.",
       date: DATE,
-      cars: ["avanza", "xenia", "apv"],
+      cars: ["avanza", "xenia", "apv", "innova", "hiace"],
       sections: [
         {
-          h: "Tiga mobil yang kami sewakan",
+          h: "Mobil yang kami sewakan",
           p: [
-            "Kami menyewakan tiga mobil keluarga di Bali: Toyota Avanza, Daihatsu Xenia, dan Suzuki APV. Ketiganya tersedia dengan sopir, dan tarifnya ada di tiap halaman model.",
+            "Kami menyewakan mobil keluarga di Bali: Toyota Avanza, Daihatsu Xenia, dan Suzuki APV, plus Toyota Innova dan Toyota Hiace untuk rombongan lebih besar. Semuanya tersedia dengan sopir/supir, dan tarifnya ada di tiap halaman model.",
           ],
         },
         {
@@ -502,14 +515,27 @@ const id: BlogContent = {
           ],
         },
         {
+          h: "Toyota Innova",
+          p: [
+            "Muat hingga 7 orang. MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa di perjalanan panjang. Tersedia dengan sopir untuk sewa full day (maks 10 jam).",
+          ],
+        },
+        {
+          h: "Toyota Hiace",
+          p: [
+            "Muat hingga 14 orang. Minibus untuk rombongan besar, seperti keluarga besar atau teman-teman yang berlibur bersama, jadi semua naik dalam satu kendaraan. Tersedia dengan sopir untuk sewa full day (maks 10 jam).",
+          ],
+        },
+        {
           h: "Cara memilih",
           list: [
             "1 sampai 4 orang dengan bagasi biasa: Avanza atau Xenia.",
             "5 sampai 6 orang: Avanza atau Xenia, atau APV kalau bawa lebih banyak tas.",
-            "6 sampai 7 orang atau bagasi banyak: APV.",
+            "6 sampai 7 orang atau bagasi banyak: APV atau Innova.",
+            "8 sampai 14 orang: Hiace.",
           ],
           p: [
-            "Masih bingung? Sebutkan jumlah rombongan dan kami rekomendasikan mobilnya. Tarif dengan sopir yang tercantum di situs sama untuk ketiga mobil.",
+            "Masih bingung? Sebutkan jumlah rombongan dan kami rekomendasikan mobilnya. Tarif dengan sopir yang tercantum di situs sama untuk Avanza, Xenia, dan APV. Innova dan Hiace punya tarif full day sendiri.",
           ],
         },
       ],

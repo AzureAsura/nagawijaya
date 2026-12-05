@@ -1,7 +1,7 @@
 export type OptionType =
   "automatic" | "manual" | "hdTour" | "fdTour" | "fdTour10" | "fdTour10Far";
 
-export type CarKey = "avanza" | "xenia" | "apv";
+export type CarKey = "avanza" | "xenia" | "apv" | "innova" | "hiace";
 
 export type Car = {
   key: CarKey;
@@ -23,6 +23,8 @@ export const CAR_SLUGS: Record<CarKey, { en: string; id: string }> = {
   avanza: { en: "bali-avanza-rental", id: "sewa-avanza-bali" },
   xenia: { en: "bali-xenia-rental", id: "sewa-xenia-bali" },
   apv: { en: "bali-apv-rental", id: "sewa-apv-bali" },
+  innova: { en: "bali-innova-rental", id: "sewa-innova-bali" },
+  hiace: { en: "bali-hiace-rental", id: "sewa-hiace-bali" },
 };
 
 export const CAR_KEYS = Object.keys(CAR_SLUGS) as CarKey[];
@@ -41,7 +43,8 @@ export type PriceGroupKey =
   | "fdTour10"
   | "fdTour10Far"
   | "charter"
-  | "roundTrip";
+  | "roundTrip"
+  | "largeCars";
 
 export const PRICE_LIST: { key: PriceGroupKey; prices: number[] }[] = [
   {
@@ -71,6 +74,7 @@ export const PRICE_LIST: { key: PriceGroupKey; prices: number[] }[] = [
   },
   { key: "charter", prices: [430000, 500000, 540000, 600000] },
   { key: "roundTrip", prices: [700000, 850000] },
+  { key: "largeCars", prices: [800000, 1200000] },
 ];
 
 export const WHATSAPP_NUMBER = "6281339730648";
@@ -148,6 +152,22 @@ export const WITH_DRIVER_CARS: Car[] = [
     price: 600000,
     capacity: 7,
     options: [...CHARTER],
+  },
+  {
+    key: "innova",
+    name: "Toyota Innova",
+    image: "/images/cars/innova.webp",
+    price: 800000,
+    capacity: 7,
+    options: [{ type: "fdTour10", price: 800000, hours: 10 }],
+  },
+  {
+    key: "hiace",
+    name: "Toyota Hiace",
+    image: "/images/cars/hiace.webp",
+    price: 1200000,
+    capacity: 14,
+    options: [{ type: "fdTour10", price: 1200000, hours: 10 }],
   },
 ];
 
@@ -376,6 +396,108 @@ export const GALLERY = [
     src: "/images/gallery/g37.webp",
     width: 900,
     height: 420,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g38.webp",
+    width: 714,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g39.webp",
+    width: 900,
+    height: 676,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g40.webp",
+    width: 574,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g41.webp",
+    width: 414,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g42.webp",
+    width: 676,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g43.webp",
+    width: 900,
+    height: 702,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g44.webp",
+    width: 610,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g45.webp",
+    width: 414,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g46.webp",
+    width: 506,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g47.webp",
+    width: 414,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g48.webp",
+    width: 600,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g49.webp",
+    width: 414,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g50.webp",
+    width: 470,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g51.webp",
+    width: 772,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g52.webp",
+    width: 704,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g53.webp",
+    width: 414,
+    height: 900,
+    position: "center",
+  },
+  {
+    src: "/images/gallery/g54.webp",
+    width: 788,
+    height: 900,
     position: "center",
   },
 ];

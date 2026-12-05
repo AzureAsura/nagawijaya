@@ -34,23 +34,34 @@ export default function Listings({
         <div
           className={clsx(
             "mt-[8vw] grid grid-cols-1 gap-[4vw] md:grid-cols-2 md:gap-[2vw] lg:mt-[3vw] lg:gap-[1.05vw]",
-            cars.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4",
+            cars.length === 3 && "lg:grid-cols-3",
+            cars.length === 4 && "lg:grid-cols-4",
+            cars.length === 5 && "lg:grid-cols-6",
           )}
         >
           {cars.map((car, i) => (
-            <CardListing
+            <div
               key={car.name}
-              car={car}
-              index={i}
-              dict={dict}
-              href={`/${lang}/${CAR_SLUGS[car.key][lang]}`}
-              pricesHref={`/${lang}/${PRICE_LIST_SLUG[lang]}`}
-              pricesLabel={
-                car.options.some((o) => o.type === "hdTour")
-                  ? pricesLabel
-                  : undefined
-              }
-            />
+              className={clsx(
+                cars.length === 5 && "lg:col-span-2",
+                cars.length === 5 && i === 3 && "lg:col-start-2",
+              )}
+            >
+              <CardListing
+                car={car}
+                index={i}
+                dict={dict}
+                href={`/${lang}/${CAR_SLUGS[car.key][lang]}`}
+                pricesHref={`/${lang}/${PRICE_LIST_SLUG[lang]}`}
+                pricesLabel={
+                  car.options.some(
+                    (o) => o.type !== "automatic" && o.type !== "manual",
+                  )
+                    ? pricesLabel
+                    : undefined
+                }
+              />
+            </div>
           ))}
         </div>
       </Container>

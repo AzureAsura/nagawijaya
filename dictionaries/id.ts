@@ -6,7 +6,7 @@ export const id: Dictionary = {
   meta: {
     title: "Sewa Mobil Bali Murah 2026 | Lepas Kunci & Dengan Sopir",
     description:
-      "Sewa mobil Bali murah: Avanza, Xenia, APV. Lepas kunci atau dengan sopir/supir, antar jemput bandara Ngurah Rai. Pesan via WhatsApp 24 jam.",
+      "Sewa mobil Bali murah: Avanza, Xenia, APV, Innova, Hiace. Lepas kunci atau dengan sopir/supir, antar jemput bandara Ngurah Rai. Pesan via WhatsApp 24 jam.",
     keywords: [
       "sewa mobil bali",
       "rental mobil bali",
@@ -24,6 +24,8 @@ export const id: Dictionary = {
       "charter mobil bali",
       "sewa mobil xenia bali",
       "sewa mobil apv bali",
+      "sewa innova bali",
+      "sewa hiace bali",
       "bali car rental",
       "rent car bali",
     ],
@@ -125,6 +127,23 @@ export const id: Dictionary = {
       "Tamu berpakaian adat Bali di pura tepi danau",
       "Tamu mengobrol di meja kafe di Bali",
       "Swafoto bersama sopir kami di restoran di Bali",
+      "Tamu berfoto di depan mobil abu-abu rental kami di depan hotel di Bali",
+      "Rombongan keluarga besar dengan koper di area penjemputan bandara Bali",
+      "Tamu berfoto di samping mobil putih rental kami di area parkir bandara",
+      "Tamu berfoto di samping mobil rental kami di area parkir bandara Bali",
+      "Tiga tamu duduk berfoto di taman dengan hiasan penjor Bali",
+      "Rombongan tamu dengan koper di area kedatangan bandara Bali, dijemput sopir kami",
+      "Tamu berfoto di samping mobil putih rental kami di Bali",
+      "Tamu berfoto di samping mobil putih rental kami di parkiran bandara",
+      "Deretan van putih rental kami untuk rombongan besar di Bali",
+      "Tamu berfoto di samping mobil abu-abu rental kami di area kedatangan bandara",
+      "Tamu berfoto di samping mobil putih rental kami di area parkir",
+      "Tamu berfoto di samping mobil abu-abu rental kami di Bali",
+      "Tamu berfoto dengan mobil rental kami di area parkir bandara Bali",
+      "Tamu berfoto di depan mobil abu-abu rental kami di hotel di Bali",
+      "Tamu berfoto di samping mobil putih rental kami di area parkir",
+      "Tamu berfoto di samping mobil hitam rental kami di area parkir",
+      "Mobil putih rental kami siap melayani tamu di Bali",
     ],
     clipAlts: [
       "Tamu disambut kalung bunga di gerbang pura di Bali",
@@ -222,6 +241,22 @@ export const id: Dictionary = {
           "Suzuki APV adalah mobil model van yang lega, pilihan tepat saat rombongan Anda lebih besar atau membawa banyak bagasi. Sewa dengan sopir untuk penjemputan bandara dan tur sehari di Bali.",
         best: "Cocok untuk rombongan besar hingga {capacity} orang dan bagasi tambahan.",
       },
+      innova: {
+        h1: "Sewa Mobil Toyota Innova di Bali dengan Sopir",
+        title: "Sewa Innova Bali dengan Sopir/Supir 2026 | Naga Wijaya",
+        desc: "Sewa Toyota Innova di Bali dengan sopir: Rp {from} untuk full day (maks 10 jam). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
+        intro:
+          "Toyota Innova adalah MPV yang lega dan nyaman untuk keluarga atau rombongan yang ingin lebih leluasa. Sewa dengan sopir untuk antar jemput bandara dan tur sehari penuh di Bali, tanpa pusing soal macet, parkir, atau arah jalan.",
+        best: "Cocok untuk keluarga dan rombongan hingga {capacity} orang beserta bagasi.",
+      },
+      hiace: {
+        h1: "Sewa Mobil Toyota Hiace di Bali dengan Sopir",
+        title: "Sewa Hiace Bali dengan Sopir/Supir 2026 | Naga Wijaya",
+        desc: "Sewa Toyota Hiace di Bali dengan sopir: Rp {from} untuk full day (maks 10 jam). Muat {capacity} orang, cocok untuk rombongan besar, antar jemput bandara, WhatsApp 24 jam.",
+        intro:
+          "Toyota Hiace adalah minibus untuk rombongan besar, seperti keluarga besar, grup teman, atau tamu acara. Sewa dengan sopir untuk antar jemput bandara dan tur sehari penuh di Bali, semua dalam satu kendaraan.",
+        best: "Cocok untuk rombongan besar hingga {capacity} orang beserta koper.",
+      },
     },
     faq: [
       {
@@ -249,10 +284,10 @@ export const id: Dictionary = {
     nav: "Harga Lengkap",
     title: "Harga Sewa Mobil Bali 2026 dengan Sopir/Supir | Naga Wijaya",
     description:
-      "Daftar harga lengkap sewa mobil Bali 2026 dengan sopir/supir: antar jemput bandara, tur half day dan full day, charter, Bali round trip dan Java overland. Avanza, Xenia, APV.",
+      "Daftar harga lengkap sewa mobil Bali 2026 dengan sopir/supir: antar jemput bandara, tur half day dan full day, charter, Bali round trip dan Java overland. Avanza, Xenia, APV, Innova, Hiace.",
     h1: "Harga Sewa Mobil Bali 2026 dengan Sopir",
     intro:
-      "Daftar harga lengkap 2026 untuk sewa Avanza, Xenia, atau APV dengan sopir/supir di Bali: antar jemput bandara dan pelabuhan, tur half day dan full day, charter mobil, serta perjalanan jauh. Harga dalam rupiah per mobil, bukan per orang.",
+      "Daftar harga lengkap 2026 untuk sewa Avanza, Xenia, APV, Innova, atau Hiace dengan sopir/supir di Bali: antar jemput bandara dan pelabuhan, tur half day dan full day, charter mobil, serta perjalanan jauh. Harga dalam rupiah per mobil, bukan per orang.",
     breadcrumb: "Remah roti",
     home: "Beranda",
     colDescription: "Deskripsi",
@@ -372,6 +407,13 @@ export const id: Dictionary = {
           "Java overland (sudah termasuk tunjangan sopir)",
         ],
       },
+      largeCars: {
+        title: "Innova dan Hiace dengan Sopir",
+        rows: [
+          "Toyota Innova Full Day (maks 10 jam)",
+          "Toyota Hiace Full Day (maks 10 jam)",
+        ],
+      },
     },
   },
   terms: {
@@ -400,7 +442,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Mobil di Bali per Hari?",
         answer:
-          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Lihat daftar harga di atas.",
+          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova Rp 800.000 dan Toyota Hiace Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
       },
       {
         question: "Bagaimana Cara Memesan?",
@@ -449,7 +491,7 @@ export const id: Dictionary = {
       {
         question: "Mobil Apa Saja yang Bisa Disewa di Bali?",
         answer:
-          "Kami menyewakan Toyota Avanza, Daihatsu Xenia, dan Suzuki APV, baik lepas kunci maupun dengan sopir.",
+          "Kami menyewakan Toyota Avanza, Daihatsu Xenia, dan Suzuki APV, baik lepas kunci maupun dengan sopir. Toyota Innova dan Toyota Hiace tersedia dengan sopir untuk rombongan lebih besar.",
       },
       {
         question: "Lebih Baik Lepas Kunci atau Dengan Sopir di Bali?",

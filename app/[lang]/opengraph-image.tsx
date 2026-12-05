@@ -49,7 +49,7 @@ export default async function OpengraphImage({
       <div
         style={{ fontSize: 32, marginTop: 36, opacity: 0.6, display: "flex" }}
       >
-        Avanza · Xenia · APV
+        Avanza · Xenia · APV · Innova · Hiace
       </div>
     </div>,
     size,

@@ -6,7 +6,7 @@ export const en: Dictionary = {
   meta: {
     title: "Bali Car Rental 2026 | Self Drive & With Driver",
     description:
-      "Rent a car in Bali: Avanza, Xenia, APV. Self drive or with driver, airport delivery, no hidden costs. Book on WhatsApp 24/7.",
+      "Rent a car in Bali: Avanza, Xenia, APV, Innova, Hiace. Self drive or with driver, airport delivery, no hidden costs. Book on WhatsApp 24/7.",
     keywords: [
       "bali car rental",
       "rent a car bali",
@@ -20,6 +20,8 @@ export const en: Dictionary = {
       "toyota avanza rental bali",
       "daihatsu xenia rental bali",
       "suzuki apv rental bali",
+      "toyota innova rental bali",
+      "toyota hiace rental bali",
       "sewa mobil bali",
       "rental mobil bali",
     ],
@@ -121,6 +123,23 @@ export const en: Dictionary = {
       "Guests in traditional Balinese dress at a lake temple",
       "Guests chatting at a cafe table in Bali",
       "Selfie with our driver at a restaurant in Bali",
+      "Guest posing in front of our gray rental car outside a hotel in Bali",
+      "Large family group with suitcases at an airport pickup area in Bali",
+      "Guest posing next to our white rental car in the airport parking area",
+      "Guest posing next to our rental car in the Bali airport parking area",
+      "Three guests sitting for a photo in a garden decorated with Balinese penjor",
+      "Group of guests with suitcases at the Bali airport arrivals area, picked up by our driver",
+      "Guest posing next to our white rental car in Bali",
+      "Guest posing next to our white rental car in the airport parking",
+      "Row of our white vans for large groups in Bali",
+      "Guest posing next to our gray rental car at the airport arrivals area",
+      "Guest posing next to our white rental car in the parking area",
+      "Guest posing next to our gray rental car in Bali",
+      "Guest posing with our rental car in the Bali airport parking area",
+      "Guest posing in front of our gray rental car at a hotel in Bali",
+      "Guest posing next to our white rental car in the parking area",
+      "Guest posing next to our black rental car in the parking area",
+      "Our white rental car ready to serve guests in Bali",
     ],
     clipAlts: [
       "Guest welcomed with a flower garland at a Bali temple gate",
@@ -218,6 +237,22 @@ export const en: Dictionary = {
           "The Suzuki APV is a roomy van-style vehicle, a good choice when your group is a little bigger or travels with more luggage. Rent it with a driver for airport pickups and day tours around Bali.",
         best: "Best for larger groups of up to {capacity} people and extra luggage.",
       },
+      innova: {
+        h1: "Toyota Innova Rental in Bali With Driver",
+        title: "Toyota Innova Rental Bali With Driver 2026 | Naga Wijaya",
+        desc: "Rent a Toyota Innova in Bali with a driver: Rp {from} for a full day (max 10 hours). Seats {capacity}, airport pickup, WhatsApp 24/7.",
+        intro:
+          "The Toyota Innova is a roomy, comfortable MPV for families or groups who want more space. Rent it with a driver for airport pickups and full day tours around Bali, without worrying about traffic, parking, or directions.",
+        best: "Best for families and groups of up to {capacity} people with luggage.",
+      },
+      hiace: {
+        h1: "Toyota Hiace Rental in Bali With Driver",
+        title: "Toyota Hiace Rental Bali With Driver 2026 | Naga Wijaya",
+        desc: "Rent a Toyota Hiace in Bali with a driver: Rp {from} for a full day (max 10 hours). Seats {capacity}, ideal for large groups, airport pickup, WhatsApp 24/7.",
+        intro:
+          "The Toyota Hiace is a minibus for large groups, such as big families, friends traveling together, or event guests. Rent it with a driver for airport pickups and full day tours around Bali, all in one vehicle.",
+        best: "Best for large groups of up to {capacity} people with suitcases.",
+      },
     },
     faq: [
       {
@@ -245,10 +280,10 @@ export const en: Dictionary = {
     nav: "Full Prices",
     title: "Bali Car Rental Prices 2026 With Driver | Naga Wijaya",
     description:
-      "Full 2026 price list for Bali car rental with driver: airport transfers, half day and full day tours, car charter, Bali round trip and Java overland. Avanza, Xenia, APV.",
+      "Full 2026 price list for Bali car rental with driver: airport transfers, half day and full day tours, car charter, Bali round trip and Java overland. Avanza, Xenia, APV, Innova, Hiace.",
     h1: "Bali Car Rental Prices 2026 With Driver",
     intro:
-      "Complete 2026 price list for renting an Avanza, Xenia or APV with a driver in Bali: airport and harbour transfers, half day and full day tours, car charter, and long trips. Prices are in rupiah per car, not per person.",
+      "Complete 2026 price list for renting an Avanza, Xenia, APV, Innova or Hiace with a driver in Bali: airport and harbour transfers, half day and full day tours, car charter, and long trips. Prices are in rupiah per car, not per person.",
     breadcrumb: "Breadcrumb",
     home: "Home",
     colDescription: "Description",
@@ -368,6 +403,13 @@ export const en: Dictionary = {
           "Java overland (driver allowance included)",
         ],
       },
+      largeCars: {
+        title: "Innova and Hiace With Driver",
+        rows: [
+          "Toyota Innova full day (max 10 hours)",
+          "Toyota Hiace full day (max 10 hours)",
+        ],
+      },
     },
   },
   terms: {
@@ -396,7 +438,7 @@ export const en: Dictionary = {
       {
         question: "How Much Does a Car Rental in Bali Cost per Day?",
         answer:
-          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. See the pricelists above.",
+          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 800,000 and the Toyota Hiace is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
       },
       {
         question: "How Do I Book?",
@@ -445,7 +487,7 @@ export const en: Dictionary = {
       {
         question: "Which Cars Can I Rent in Bali?",
         answer:
-          "We rent the Toyota Avanza, Daihatsu Xenia, and Suzuki APV, both self drive and with a driver.",
+          "We rent the Toyota Avanza, Daihatsu Xenia, and Suzuki APV, both self drive and with a driver. The Toyota Innova and Toyota Hiace are available with a driver for larger groups.",
       },
       {
         question: "Self Drive or With Driver, Which Is Better in Bali?",

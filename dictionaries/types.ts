@@ -1,4 +1,4 @@
-import type { OptionType } from "@/constant";
+import type { CarKey, OptionType } from "@/constant";
 
 export type Locale = "en" | "id";
 
@@ -76,7 +76,7 @@ export type Dictionary = {
       seats: string;
     };
     items: Record<
-      "avanza" | "xenia" | "apv",
+      CarKey,
       {
         h1: string;
         title: string;
@@ -112,7 +112,8 @@ export type Dictionary = {
       | "fdTour10"
       | "fdTour10Far"
       | "charter"
-      | "roundTrip",
+      | "roundTrip"
+      | "largeCars",
       { title: string; rows: string[] }
     >;
   };

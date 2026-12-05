@@ -60,7 +60,7 @@ Before the final response, run one reporting pass. If candidates remain, from th
 
 ## Keywords, model pages & performance (ALWAYS follow)
 
-- Target terms: sewa mobil bali, rental mobil bali, (lepas kunci | dengan sopir | dengan supir), murah, per hari, harga 2026, bandara Ngurah Rai; EN: bali car rental, rent car bali, with driver, private driver, airport. Use both "sopir" and "supir" in Indonesian copy and keywords. Only mention cars we actually have: Toyota Avanza, Daihatsu Xenia, Suzuki APV.
+- Target terms: sewa mobil bali, rental mobil bali, (lepas kunci | dengan sopir | dengan supir), murah, per hari, harga 2026, bandara Ngurah Rai; EN: bali car rental, rent car bali, with driver, private driver, airport. Use both "sopir" and "supir" in Indonesian copy and keywords. Only mention cars we actually have: Toyota Avanza, Daihatsu Xenia, Suzuki APV, Toyota Innova, Toyota Hiace (Innova and Hiace are with driver only: Rp 800.000 and Rp 1.200.000 per full day, max 10 hours, not part of the 2026 sheet and no +Rp 100.000). Gallery photos show other cars (XL7, Xpander, Fortuner, etc.): never name those cars in copy or alt text.
 - Each car has its own page at `/[lang]/[car]` (slugs in `CAR_SLUGS`, `constant/index.ts`); new cars need a slug, dictionary entry in `models.items`, and a sitemap entry (automatic via `CAR_KEYS`). Listing cards link to them.
 - Public images and videos are served with `Cache-Control: immutable` (`next.config.ts`): rename a file when its content changes.
 - Do not animate opacity on above-the-fold hero content (hurts LCP); keep Lighthouse mobile Performance >= 95, Accessibility/Best Practices/SEO = 100.
