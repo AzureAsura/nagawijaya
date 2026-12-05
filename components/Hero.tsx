@@ -8,7 +8,7 @@ import Container from "./shared/container";
 
 export default function Hero({ dict }: { dict: Dictionary["hero"] }) {
   return (
-    <section className="pt-[18vw] pb-[10vw] lg:pt-[8vw] lg:pb-[5vw]">
+    <section className="pt-[26vw] pb-[10vw] lg:pt-[8vw] lg:pb-[5vw]">
       <Container className="relative">
         <motion.h1
           initial={{ y: "2vw" }}
