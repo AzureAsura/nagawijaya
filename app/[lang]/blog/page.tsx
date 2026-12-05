@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Container from "@/components/shared/container";
 import WhatsappFloat from "@/components/shared/whatsapp-float";
-import { BRAND } from "@/constant";
+import { BRAND, ogImages } from "@/constant";
 import { getDictionary, hasLocale } from "@/dictionaries";
 import { getBlog } from "@/dictionaries/blog";
 
@@ -37,11 +37,13 @@ export async function generateMetadata({
       description: labels.description,
       url: `/${lang}/blog`,
       locale: dict.ogLocale,
+      images: ogImages(lang, dict.meta.ogImageAlt),
     },
     twitter: {
       card: "summary_large_image",
       title: labels.title,
       description: labels.description,
+      images: ogImages(lang, dict.meta.ogImageAlt),
     },
   };
 }

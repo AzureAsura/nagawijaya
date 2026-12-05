@@ -16,6 +16,7 @@ import {
   WHATSAPP_NUMBER,
   WITH_DRIVER_CARS,
   type CarKey,
+  ogImages,
 } from "@/constant";
 import { LOCALES, getDictionary, hasLocale, type Locale } from "@/dictionaries";
 
@@ -82,11 +83,13 @@ export async function generateMetadata({
         description: p.description,
         url: `/${lang}/${slug}`,
         locale: getDictionary(lang).ogLocale,
+        images: ogImages(lang, getDictionary(lang).meta.ogImageAlt),
       },
       twitter: {
         card: "summary_large_image",
         title: p.title,
         description: p.description,
+        images: ogImages(lang, getDictionary(lang).meta.ogImageAlt),
       },
     };
   }
@@ -120,8 +123,14 @@ export async function generateMetadata({
       description,
       url: path,
       locale: dict.ogLocale,
+      images: ogImages(lang, dict.meta.ogImageAlt),
     },
-    twitter: { card: "summary_large_image", title: m.title, description },
+    twitter: {
+      card: "summary_large_image",
+      title: m.title,
+      description,
+      images: ogImages(lang, dict.meta.ogImageAlt),
+    },
   };
 }
 

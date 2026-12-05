@@ -28,7 +28,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Site is bilingual: `/en` and `/id` under `app/[lang]`. All visible copy lives in `dictionaries/en.ts` and `dictionaries/id.ts` (typed by `dictionaries/types.ts`); every new section or string needs both languages.
 - Components receive a `dict` slice from `app/[lang]/page.tsx`; `constant/index.ts` only holds non-translatable data (images, prices, WhatsApp number, `SITE_URL`).
 - Production URL is `https://nagawijaya.site`. Keep one `<h1>` per page (hero), keyword-bearing: "Sewa Mobil Bali" (ID) / "Bali Car Rental" (EN).
-- Images in `public/images` (webp) for the hero and cars; give every image a localized, descriptive `alt`.
+- Images in `public/images` (webp) for the hero and cars; give every image a localized, descriptive `alt`. Share-preview images `public/images/og-id.jpg` and `og-en.jpg` (1200x630 JPG under 300 KB, WhatsApp/Facebook do not read webp) show the fleet; every page sets them through `ogImages()` in `constant/index.ts`. When the fleet changes, re-render them under a new filename (images are immutable-cached).
 - Structured data is in `components/shared/json-ld.tsx`; never add Review/AggregateRating until testimonials are real.
 
 <!-- BEGIN:nextjs-agent-feedback -->

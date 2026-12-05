@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter_Tight, Archivo } from "next/font/google";
 import { notFound } from "next/navigation";
 import SmoothScroll from "@/components/shared/smooth-scroll";
-import { BRAND, SITE_URL } from "@/constant";
+import { BRAND, SITE_URL, ogImages } from "@/constant";
 import { LOCALES, getDictionary, hasLocale } from "@/dictionaries";
 import "../globals.css";
 
@@ -56,11 +56,13 @@ export async function generateMetadata({
       alternateLocale: LOCALES.filter((l) => l !== lang).map(
         (l) => getDictionary(l).ogLocale,
       ),
+      images: ogImages(lang, meta.ogImageAlt),
     },
     twitter: {
       card: "summary_large_image",
       title: meta.title,
       description: meta.description,
+      images: ogImages(lang, meta.ogImageAlt),
     },
     robots: {
       index: true,

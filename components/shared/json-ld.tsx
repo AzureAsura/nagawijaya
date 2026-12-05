@@ -45,7 +45,7 @@ export default function JsonLd({
       url,
       logo: `${SITE_URL}/icon.png`,
       description: dict.meta.description,
-      image: `${url}/opengraph-image`,
+      image: `${SITE_URL}/images/og-${lang}.jpg`,
       telephone: `+${WHATSAPP_NUMBER}`,
       priceRange: `Rp ${Math.min(...prices).toLocaleString("en-US")} - Rp ${Math.max(...prices).toLocaleString("en-US")}`,
       currenciesAccepted: "IDR",

@@ -19,6 +19,10 @@ export const SITE_URL = "https://nagawijaya.site";
 
 export const BRAND = "Naga Wijaya";
 
+export const ogImages = (lang: string, alt: string) => [
+  { url: `/images/og-${lang}.jpg`, width: 1200, height: 630, alt },
+];
+
 export const CAR_SLUGS: Record<CarKey, { en: string; id: string }> = {
   avanza: { en: "bali-avanza-rental", id: "sewa-avanza-bali" },
   xenia: { en: "bali-xenia-rental", id: "sewa-xenia-bali" },

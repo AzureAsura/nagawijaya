@@ -11,6 +11,7 @@ import {
   SITE_URL,
   WHATSAPP_NUMBER,
   WITH_DRIVER_CARS,
+  ogImages,
 } from "@/constant";
 import { LOCALES, getDictionary, hasLocale } from "@/dictionaries";
 import { findPost, getBlog, postSlug } from "@/dictionaries/blog";
@@ -51,11 +52,13 @@ export async function generateMetadata({
       url: `/${lang}/blog/${slug}`,
       locale: dict.ogLocale,
       publishedTime: post.date,
+      images: ogImages(lang, dict.meta.ogImageAlt),
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
+      images: ogImages(lang, dict.meta.ogImageAlt),
     },
   };
 }
