@@ -88,7 +88,6 @@ export const id: Dictionary = {
     description:
       "Tamu asli, perjalanan asli. Penjemputan bandara, perjalanan bersama sopir kami, dan momen di seluruh Bali.",
     loadMore: "Muat lebih banyak foto",
-    play: "Putar video",
     alts: [
       "Tamu berswafoto dengan sopir kami di bandara Bali",
       "Tamu berfoto di samping mobil rental kami di Bali",
@@ -143,12 +142,6 @@ export const id: Dictionary = {
       "Tamu berfoto di depan mobil abu-abu rental kami di hotel di Bali",
       "Tamu berfoto di samping mobil putih rental kami di area parkir",
       "Tamu berfoto di samping mobil hitam rental kami di area parkir",
-      "Mobil putih rental kami siap melayani tamu di Bali",
-    ],
-    clipAlts: [
-      "Tamu disambut kalung bunga di gerbang pura di Bali",
-      "Tamu naik golf cart di resor di Bali",
-      "Tamu dalam perjalanan singkat di Bali",
     ],
   },
   testimonials: {

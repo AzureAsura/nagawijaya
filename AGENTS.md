@@ -55,7 +55,7 @@ Before the final response, run one reporting pass. If candidates remain, from th
 ## Media (ALWAYS follow)
 
 - Photos live in `public/images/gallery` as webp (max 900 px, EXIF stripped); videos in `public/videos` as H.264 mp4 with a webp poster in `public/videos/posters`. Raw client files stay in `media-source/` (git-ignored), never in `public/`.
-- Videos use `preload="none"` and a poster; testimonial videos start only on click, gallery clips are muted and play only while in view.
+- Videos use `preload="none"` and a poster; testimonial videos start only on click. The gallery is photos only: no video clips.
 - No copyrighted music in videos. Testimonials are real guest videos only: no invented quotes, no Review/AggregateRating markup.
 
 ## Keywords, model pages & performance (ALWAYS follow)

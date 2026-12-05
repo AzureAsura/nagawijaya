@@ -3,91 +3,37 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
-import { FaPlay } from "react-icons/fa6";
-import { GALLERY, GALLERY_CLIPS, GALLERY_CLIP_POSITIONS } from "@/constant";
+import { GALLERY } from "@/constant";
 import type { Dictionary } from "@/dictionaries";
 import Container from "./shared/container";
 
 const PAGE = 20;
 
-type Item =
-  | { kind: "photo"; src: string; width: number; height: number; alt: string }
-  | {
-      kind: "clip";
-      src: string;
-      poster: string;
-      width: number;
-      height: number;
-      alt: string;
-    };
-
-function Clip({
-  item,
-  label,
-}: {
-  item: Extract<Item, { kind: "clip" }>;
-  label: string;
-}) {
-  const [playing, setPlaying] = useState(false);
-
-  if (playing) {
-    return (
-      <video
-        src={item.src}
-        poster={item.poster}
-        controls
-        autoPlay
-        loop
-        playsInline
-        aria-label={item.alt}
-        className="h-full w-full object-cover"
-      />
-    );
+function shuffledOrder(length: number, seed: number) {
+  const order = Array.from({ length }, (_, i) => i);
+  let state = seed;
+  const next = () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(next() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
   }
-
-  return (
-    <button
-      type="button"
-      onClick={() => setPlaying(true)}
-      aria-label={`${label}: ${item.alt}`}
-      className="absolute inset-0 cursor-pointer"
-    >
-      <Image
-        src={item.poster}
-        alt={item.alt}
-        fill
-        sizes="(min-width: 1024px) 19vw, (min-width: 768px) 31vw, 47vw"
-        className="object-cover"
-      />
-      <span className="absolute inset-0 flex items-center justify-center bg-black/10">
-        <motion.span
-          whileHover={{ scale: 1.1 }}
-          className="flex h-[12vw] w-[12vw] items-center justify-center rounded-full bg-[#b4532a] text-white shadow-[0_1vw_3vw_rgba(0,0,0,0.3)] lg:h-[3.6vw] lg:w-[3.6vw]"
-        >
-          <FaPlay className="ml-[0.8vw] h-[4vw] w-[4vw] lg:ml-[0.25vw] lg:h-[1.2vw] lg:w-[1.2vw]" />
-        </motion.span>
-      </span>
-    </button>
-  );
+  return order;
 }
+
+const ORDER = shuffledOrder(GALLERY.length, 20261205);
 
 export default function Gallery({ dict }: { dict: Dictionary["gallery"] }) {
   const [visible, setVisible] = useState(PAGE);
 
-  const items: Item[] = GALLERY.map((p, i) => ({
-    kind: "photo",
-    src: p.src,
-    width: p.width,
-    height: p.height,
+  const items = ORDER.map((i) => ({
+    ...GALLERY[i],
     alt: dict.alts[i],
   }));
-  GALLERY_CLIPS.forEach((c, i) => {
-    items.splice(GALLERY_CLIP_POSITIONS[i], 0, {
-      kind: "clip",
-      ...c,
-      alt: dict.clipAlts[i],
-    });
-  });
 
   return (
     <section id="gallery" className="py-[12vw] lg:py-[5vw]">
@@ -120,17 +66,13 @@ export default function Gallery({ dict }: { dict: Dictionary["gallery"] }) {
                 className="relative w-full bg-[#f4f4f4]"
                 style={{ aspectRatio: `${item.width} / ${item.height}` }}
               >
-                {item.kind === "photo" ? (
-                  <Image
-                    src={item.src}
-                    alt={item.alt}
-                    fill
-                    sizes="(min-width: 1024px) 19vw, (min-width: 768px) 31vw, 47vw"
-                    className="object-cover"
-                  />
-                ) : (
-                  <Clip item={item} label={dict.play} />
-                )}
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(min-width: 1024px) 19vw, (min-width: 768px) 31vw, 47vw"
+                  className="object-cover"
+                />
               </div>
             </motion.div>
           ))}

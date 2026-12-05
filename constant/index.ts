@@ -494,36 +494,7 @@ export const GALLERY = [
     height: 900,
     position: "center",
   },
-  {
-    src: "/images/gallery/g54.webp",
-    width: 788,
-    height: 900,
-    position: "center",
-  },
 ];
-
-export const GALLERY_CLIPS = [
-  {
-    src: "/videos/clip-1.mp4",
-    poster: "/videos/posters/clip-1.webp",
-    width: 360,
-    height: 640,
-  },
-  {
-    src: "/videos/clip-2.mp4",
-    poster: "/videos/posters/clip-2.webp",
-    width: 360,
-    height: 778,
-  },
-  {
-    src: "/videos/clip-3.mp4",
-    poster: "/videos/posters/clip-3.webp",
-    width: 360,
-    height: 640,
-  },
-];
-
-export const GALLERY_CLIP_POSITIONS = [3, 11, 19];
 
 export const TESTIMONIAL_VIDEOS = [
   {

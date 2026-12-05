@@ -46,9 +46,7 @@ export type Dictionary = {
     title: string;
     description: string;
     loadMore: string;
-    play: string;
     alts: string[];
-    clipAlts: string[];
   };
   testimonials: {
     title: string;

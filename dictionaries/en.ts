@@ -84,7 +84,6 @@ export const en: Dictionary = {
     description:
       "Real guests, real trips. Airport pickups, rides with our driver, and moments around Bali.",
     loadMore: "Load more photos",
-    play: "Play video",
     alts: [
       "Guests taking a selfie with our driver at Bali airport",
       "Guests posing next to our rental car in Bali",
@@ -139,12 +138,6 @@ export const en: Dictionary = {
       "Guest posing in front of our gray rental car at a hotel in Bali",
       "Guest posing next to our white rental car in the parking area",
       "Guest posing next to our black rental car in the parking area",
-      "Our white rental car ready to serve guests in Bali",
-    ],
-    clipAlts: [
-      "Guest welcomed with a flower garland at a Bali temple gate",
-      "Guests riding a golf cart through a Bali resort",
-      "Guests on a short trip in Bali",
     ],
   },
   testimonials: {
