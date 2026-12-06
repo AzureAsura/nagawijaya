@@ -38,7 +38,6 @@ export const id: Dictionary = {
     book: "Pesan Sekarang",
     openMenu: "Buka menu",
     closeMenu: "Tutup menu",
-    prices: "Harga Lengkap",
     language: "Bahasa",
   },
   hero: {
@@ -277,14 +276,12 @@ export const id: Dictionary = {
     nav: "Harga Lengkap",
     title: "Harga Sewa Mobil Bali 2026 dengan Sopir/Supir | Naga Wijaya",
     description:
-      "Daftar harga lengkap sewa mobil Bali 2026 dengan sopir/supir: antar jemput bandara, tur half day dan full day, charter, Bali round trip dan Java overland. Avanza, Xenia, APV, Innova, Hiace.",
+      "Daftar harga sewa mobil Bali 2026 dengan sopir/supir: antar jemput bandara per zona, half day, full day, dan Bali round trip. Avanza, Xenia, APV, Innova, Hiace.",
     h1: "Harga Sewa Mobil Bali 2026 dengan Sopir",
     intro:
-      "Daftar harga lengkap 2026 untuk sewa Avanza, Xenia, APV, Innova, atau Hiace dengan sopir/supir di Bali: antar jemput bandara dan pelabuhan, tur half day dan full day, charter mobil, serta perjalanan jauh. Harga dalam rupiah per mobil, bukan per orang.",
+      "Daftar harga 2026 untuk sewa Avanza, Xenia, atau APV dengan sopir/supir di Bali: antar jemput bandara dan pelabuhan per zona, charter half day dan full day, serta Bali round trip. Harga dalam rupiah per mobil, bukan per orang.",
     breadcrumb: "Remah roti",
     home: "Beranda",
-    colDescription: "Deskripsi",
-    colPrice: "Harga 2026",
     notesTitle: "Catatan",
     seeAll: "Lihat daftar harga lengkap",
     book: "Pesan Via Whatsapp",
@@ -297,115 +294,49 @@ export const id: Dictionary = {
       "Pembatalan setelah kendaraan standby di bandara, hotel, atau titik jemput dikenakan biaya 50%.",
       "Harga berlaku untuk tahun 2026.",
     ],
-    groups: {
-      transfer: {
-        title: "Antar Jemput Bandara / Pelabuhan (sekali jalan)",
-        rows: [
-          "Bandara ke hotel (Kuta, Legian, Seminyak)",
-          "Bandara ke hotel (Sanur, Canggu, Jimbaran, Nusa Dua)",
-          "Bandara ke hotel (Ubud, Kedewatan, Ungasan, Uluwatu)",
-          "Bandara ke hotel (Payangan, Tegalalang, Tanah Lot)",
-          "Bandara ke hotel (Candidasa, Padang Bai, Sidemen, Belayu, Puri Taman Sari)",
-          "Bandara ke hotel (Lovina, Gilimanuk, Pemuteran, Amed, Tembok)",
-          "Transfer ke Ketapang",
-          "Antar bandara dengan spa (area hotel Bali selatan)",
-          "Antar bandara + HD tour Uluwatu atau Tanah Lot, 8 jam (area hotel Bali selatan)",
-          "Antar bandara + Uluwatu, Kecak, makan malam, 10 jam (area hotel Bali selatan)",
-        ],
-      },
-      hotel: {
-        title: "Transfer Antar Hotel + Satu Layanan",
-        rows: [
-          "Transfer hotel (Kuta, Seminyak, Nusa Dua, Jimbaran) dengan makan siang",
-          "Transfer hotel (Ubud, Canggu, Kerobokan) dengan makan siang",
-          "Transfer hotel (semua area: Sanur, Kuta, Seminyak, Ubud, Nusa Dua, Canggu) dengan makan malam",
-        ],
-      },
-      activity: {
-        title: "Transfer Pulang-Pergi untuk Satu Aktivitas",
-        rows: [
-          "Spa (area Kuta, Sanur, Jimbaran, Nusa Dua)",
-          "Watersport (Tanjung Benoa, belajar surfing Kuta, Waterbom Kuta)",
-          "Makan malam atau romantic dinner (area Kuta, Sanur, Jimbaran, Nusa Dua)",
-          "Devdan Show (hiburan di area Nusa Dua, area Tanjung Benoa)",
-        ],
-      },
-      hdTour: {
-        title: "HD Tour (Half Day), Maksimal 6 Jam",
-        rows: [
-          "Tur Uluwatu / Uluwatu + Kecak",
-          "Denpasar city tour",
-          "Tur Tanah Lot",
-          "Tur Ubud (Ubud art / Bali Bird Park / Bali Zoo / swing saja)",
-          "Mengwi, Alas Kedaton",
-          "Uluwatu Kecak dinner di area Jimbaran atau Kuta",
-        ],
-      },
-      fdTour8: {
-        title: "FD Tour (Full Day), Maksimal 8 Jam",
-        rows: [
-          "Tur Ubud art dan Tampaksiring (Celuk, Ubud pusat atau pasar, Goa Gajah, Tirta Empul)",
-          "Antar bandara + HD tour Uluwatu atau Tanah Lot (8 jam)",
-        ],
-      },
-      fdTour10: {
-        title: "FD Tour 10 Jam (3 objek atau maksimal 4 objek, area dekat)",
-        rows: [
-          "Mengwi, Alas Kedaton, Tanah Lot",
-          "Barong, tur Kintamani (Barong, Celuk, Ubud, Goa Gajah, Tirta Empul, Kintamani)",
-          "Kintamani, Tegenungan, swing atau pasar Ubud",
-          "Kintamani, Ubud, Tegalalang, Tegenungan",
-          "Swing, Tegalalang, Monkey Forest",
-          "GWK, Uluwatu, Kecak, makan malam",
-          "Tukad Cepung, Tibumana",
-          "Jungle hopper Bali Safari / FD Bali Zoo / Bali Bird Park / sejenisnya",
-          "Bedugul, Jatiluwih, Batukaru",
-          "Tur Kintamani, Besakih",
-          "Tur Besakih, Tenganan",
-          "Besakih, Kertha Gosa, Goa Lawah",
-          "Antar bandara + Uluwatu, Kecak, makan malam (10 jam)",
-          "FD tour 10 jam + makan malam",
-        ],
-      },
-      fdTour10Far: {
-        title:
-          "FD Tour 10 Jam All In (4 objek atau maksimal 5 objek, area jauh)",
-        rows: [
-          "Bedugul, Jatiluwih, Batukaru, Tanah Lot",
-          "Bedugul, Mengwi, Kedaton, Tanah Lot",
-          "Ulun Danu, Handara Gate, Banyumala, Wanagiri",
-          "Bedugul, Git Git, Tanah Lot",
-          "Pura Lempuyang, Tirta Gangga",
-          "Monkey Forest, pasar Ubud, Tegenungan, Kintamani, Tegalalang / swing",
-          "Bedugul, Singaraja, Pupuan",
-          "Bedugul, Singaraja, Tanah Lot / Banyumala, Wanagiri",
-          "Kintamani, Singaraja, Bedugul (circle tour) / Kintamani swing waterfall (lengkap)",
-          "Karangasem, tur Bali Timur / Lempuyang / Tirta Gangga",
-          "FD tour 10 jam all in + makan malam",
-        ],
-      },
-      charter: {
-        title: "Charter Mobil",
-        rows: [
-          "Half day (maks 6 jam)",
-          "Full day (maks 8 jam)",
-          "Full day (maks 10 jam)",
-          "Full day all in (maks 10 jam)",
-        ],
-      },
-      roundTrip: {
-        title: "Bali Round Trip dan Java Overland",
-        rows: [
-          "Overnight / Bali round trip (sudah termasuk tunjangan sopir)",
-          "Java overland (sudah termasuk tunjangan sopir)",
-        ],
-      },
-      largeCars: {
-        title: "Innova dan Hiace dengan Sopir",
-        rows: [
-          "Toyota Innova Full Day (maks 10 jam)",
-          "Toyota Hiace Full Day (maks 10 jam)",
-        ],
+    table: {
+      title: "Daftar Harga Sewa Mobil dengan Sopir 2026",
+      intro:
+        "Berlaku untuk Avanza, Xenia, dan APV. Harga dalam rupiah per mobil, bukan per orang.",
+      colNo: "No",
+      colDescription: "Deskripsi",
+      colPrice: "Harga 2026",
+      note: "Toyota Innova {innova} dan Toyota Hiace {hiace} per full day (maks 10 jam), dengan sopir.",
+      sections: {
+        transfer: {
+          title: "Antar Jemput Bandara / Pelabuhan (atau sebaliknya)",
+          rows: [
+            { label: "Bandara ke hotel (Kuta, Legian, Seminyak)" },
+            { label: "Bandara ke hotel (Sanur, Canggu, Jimbaran, Nusa Dua)" },
+            { label: "Bandara ke hotel (Ubud, Kedewatan, Ungasan, Uluwatu)" },
+            { label: "Bandara ke hotel (Payangan, Tegalalang, Tanah Lot)" },
+            {
+              label:
+                "Bandara ke hotel (Candidasa, Padang Bai, Sidemen, Belayu, Puri Taman Sari)",
+            },
+            {
+              label:
+                "Bandara ke hotel (Lovina, Gilimanuk, Pemuteran, Amed, Tembok)",
+            },
+            {
+              label: "Transfer + makan malam atau tur + makan malam",
+              value: "2x harga transfer",
+            },
+          ],
+        },
+        charter: {
+          title: "Charter Mobil",
+          rows: [
+            { label: "Half day (maks 6 jam)" },
+            { label: "Full day (maks 10 jam)" },
+            { label: "Full day all in (maks 10 jam)" },
+            {
+              label:
+                "Overnight / Bali round trip (sudah termasuk tunjangan sopir)",
+            },
+            { label: "Jam tambahan", value: "10% dari harga" },
+          ],
+        },
       },
     },
   },
@@ -435,7 +366,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Mobil di Bali per Hari?",
         answer:
-          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova lepas kunci Rp 450.000 per hari, atau dengan sopir Rp 800.000 per full day (maks 10 jam). Toyota Hiace dengan sopir Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
+          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova lepas kunci Rp 450.000 per hari, atau dengan sopir Rp 800.000 per full day (maks 10 jam). Toyota Hiace dengan sopir Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
       },
       {
         question: "Bagaimana Cara Memesan?",
@@ -479,7 +410,7 @@ export const id: Dictionary = {
       {
         question: "Bolehkah Membawa Mobil ke Luar Bali?",
         answer:
-          "Mobil lepas kunci hanya boleh digunakan di dalam Pulau Bali. Dengan sopir, kami juga melayani Bali round trip dan Java overland (sudah termasuk tunjangan sopir), lihat daftar harga lengkap.",
+          "Mobil lepas kunci hanya boleh digunakan di dalam Pulau Bali. Dengan sopir, kami juga melayani Bali round trip (sudah termasuk tunjangan sopir), lihat daftar harga.",
       },
       {
         question: "Mobil Apa Saja yang Bisa Disewa di Bali?",
@@ -494,7 +425,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Avanza dengan Sopir di Bali?",
         answer:
-          "Toyota Avanza dengan sopir Rp 430.000 untuk 6 jam, Rp 500.000 untuk 8 jam, Rp 540.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in.",
+          "Toyota Avanza dengan sopir Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in.",
       },
       {
         question: "Bagaimana Jika Terjadi Kecelakaan?",

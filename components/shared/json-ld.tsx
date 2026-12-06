@@ -74,8 +74,13 @@ export default function JsonLd({
         "@type": "ListItem",
         position: i + 1,
         item: {
-          "@type": "Product",
+          "@type": "Service",
+          serviceType: "Car rental",
           name: car.name,
+          description: `${car.name}: ${dict.meta.description}`,
+          brand: { "@type": "Brand", name: car.name.split(" ")[0] },
+          provider: { "@id": `${SITE_URL}/#business` },
+          areaServed: { "@type": "Place", name: "Bali" },
           image: `${SITE_URL}${car.image}`,
           offers: {
             "@type": "Offer",

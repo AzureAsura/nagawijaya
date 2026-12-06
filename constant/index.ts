@@ -38,47 +38,15 @@ export const PRICE_LIST_SLUG = {
   id: "harga-sewa-mobil-bali-2026",
 };
 
-export type PriceGroupKey =
-  | "transfer"
-  | "hotel"
-  | "activity"
-  | "hdTour"
-  | "fdTour8"
-  | "fdTour10"
-  | "fdTour10Far"
-  | "charter"
-  | "roundTrip"
-  | "largeCars";
-
-export const PRICE_LIST: { key: PriceGroupKey; prices: number[] }[] = [
+export const PRICE_TABLE: {
+  key: "transfer" | "charter";
+  prices: (number | null)[];
+}[] = [
   {
     key: "transfer",
-    prices: [
-      245000, 245000, 305000, 375000, 430000, 600000, 750000, 450000, 500000,
-      540000,
-    ],
+    prices: [250000, 300000, 350000, 375000, 450000, 600000, null],
   },
-  { key: "hotel", prices: [350000, 430000, 500000] },
-  { key: "activity", prices: [350000, 350000, 350000, 350000] },
-  { key: "hdTour", prices: [430000, 430000, 430000, 430000, 430000, 430000] },
-  { key: "fdTour8", prices: [500000, 500000] },
-  {
-    key: "fdTour10",
-    prices: [
-      540000, 540000, 540000, 540000, 540000, 540000, 540000, 540000, 540000,
-      540000, 540000, 540000, 540000, 650000,
-    ],
-  },
-  {
-    key: "fdTour10Far",
-    prices: [
-      600000, 600000, 600000, 600000, 600000, 600000, 600000, 600000, 600000,
-      600000, 750000,
-    ],
-  },
-  { key: "charter", prices: [430000, 500000, 540000, 600000] },
-  { key: "roundTrip", prices: [700000, 850000] },
-  { key: "largeCars", prices: [800000, 1200000] },
+  { key: "charter", prices: [400000, 500000, 600000, 700000, null] },
 ];
 
 export const WHATSAPP_NUMBER = "6281339730648";
@@ -137,9 +105,8 @@ export const SELF_DRIVE_CARS: Car[] = [
 ];
 
 const CHARTER = [
-  { type: "hdTour", price: 430000, hours: 6 },
-  { type: "fdTour", price: 500000, hours: 8 },
-  { type: "fdTour10", price: 540000, hours: 10 },
+  { type: "hdTour", price: 400000, hours: 6 },
+  { type: "fdTour", price: 500000, hours: 10 },
   { type: "fdTour10Far", price: 600000, hours: 10 },
 ] as const;
 

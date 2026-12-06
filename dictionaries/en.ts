@@ -34,7 +34,6 @@ export const en: Dictionary = {
     book: "Book Now",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    prices: "Full Prices",
     language: "Language",
   },
   hero: {
@@ -273,14 +272,12 @@ export const en: Dictionary = {
     nav: "Full Prices",
     title: "Bali Car Rental Prices 2026 With Driver | Naga Wijaya",
     description:
-      "Full 2026 price list for Bali car rental with driver: airport transfers, half day and full day tours, car charter, Bali round trip and Java overland. Avanza, Xenia, APV, Innova, Hiace.",
+      "Bali car rental price list 2026 with driver: airport transfers by zone, half day, full day, and Bali round trip. Avanza, Xenia, APV, Innova, Hiace.",
     h1: "Bali Car Rental Prices 2026 With Driver",
     intro:
-      "Complete 2026 price list for renting an Avanza, Xenia, APV, Innova or Hiace with a driver in Bali: airport and harbour transfers, half day and full day tours, car charter, and long trips. Prices are in rupiah per car, not per person.",
+      "2026 price list for renting an Avanza, Xenia or APV with a driver in Bali: airport and harbour transfers by zone, half day and full day charter, and Bali round trip. Prices are in rupiah per car, not per person.",
     breadcrumb: "Breadcrumb",
     home: "Home",
-    colDescription: "Description",
-    colPrice: "Price 2026",
     notesTitle: "Notes",
     seeAll: "See full price list",
     book: "Book Via Whatsapp",
@@ -293,115 +290,48 @@ export const en: Dictionary = {
       "Cancellation after the car is on standby at the airport, hotel or pick-up point is charged 50%.",
       "Prices are valid for 2026.",
     ],
-    groups: {
-      transfer: {
-        title: "Airport / Harbour Transfer (one way)",
-        rows: [
-          "Airport to hotel (Kuta, Legian, Seminyak)",
-          "Airport to hotel (Sanur, Canggu, Jimbaran, Nusa Dua)",
-          "Airport to hotel (Ubud, Kedewatan, Ungasan, Uluwatu)",
-          "Airport to hotel (Payangan, Tegalalang, Tanah Lot)",
-          "Airport to hotel (Candidasa, Padang Bai, Sidemen, Belayu, Puri Taman Sari)",
-          "Airport to hotel (Lovina, Gilimanuk, Pemuteran, Amed, Tembok)",
-          "Transfer to Ketapang",
-          "Airport transfer with spa (south Bali hotel area)",
-          "Airport transfer + HD tour Uluwatu or Tanah Lot, 8 hours (south Bali hotel area)",
-          "Airport transfer + Uluwatu, Kecak, dinner, 10 hours (south Bali hotel area)",
-        ],
-      },
-      hotel: {
-        title: "Transfer Between Hotels + Single Service",
-        rows: [
-          "Hotel transfer (Kuta, Seminyak, Nusa Dua, Jimbaran) with lunch",
-          "Hotel transfer (Ubud, Canggu, Kerobokan) with lunch",
-          "Hotel transfer (all areas: Sanur, Kuta, Seminyak, Ubud, Nusa Dua, Canggu) with dinner",
-        ],
-      },
-      activity: {
-        title: "Return Transfer for a Single Activity",
-        rows: [
-          "Spa treatment (Kuta, Sanur, Jimbaran, Nusa Dua area)",
-          "Watersport (Tanjung Benoa, surfing lesson Kuta, Waterbom Kuta)",
-          "Dinner or romantic dinner (Kuta, Sanur, Jimbaran, Nusa Dua area)",
-          "Devdan Show (entertainment in Nusa Dua area, Tanjung Benoa area)",
-        ],
-      },
-      hdTour: {
-        title: "HD Tour (Half Day), Maximum 6 Hours",
-        rows: [
-          "Uluwatu tour / Uluwatu + Kecak",
-          "Denpasar city tour",
-          "Tanah Lot tour",
-          "Ubud tour (Ubud art / Bali Bird Park / Bali Zoo / swing only)",
-          "Mengwi, Alas Kedaton",
-          "Uluwatu Kecak dinner at Jimbaran or Kuta area",
-        ],
-      },
-      fdTour8: {
-        title: "FD Tour (Full Day), Maximum 8 Hours",
-        rows: [
-          "Ubud art and Tampaksiring tour (Celuk, Ubud central or market, Goa Gajah, Tirta Empul)",
-          "Airport transfer + HD tour Uluwatu or Tanah Lot (8 hours)",
-        ],
-      },
-      fdTour10: {
-        title: "FD Tour 10 Hours (3 objects or maximum 4 objects, nearby area)",
-        rows: [
-          "Mengwi, Alas Kedaton, Tanah Lot",
-          "Barong, Kintamani tour (Barong, Celuk, Ubud, Goa Gajah, Tirta Empul, Kintamani)",
-          "Kintamani, Tegenungan, swing or Ubud market",
-          "Kintamani, Ubud, Tegalalang, Tegenungan",
-          "Swing, Tegalalang, Monkey Forest",
-          "GWK, Uluwatu, Kecak, dinner",
-          "Tukad Cepung, Tibumana",
-          "Jungle hopper Bali Safari / FD Bali Zoo / Bali Bird Park / similar",
-          "Bedugul, Jatiluwih, Batukaru",
-          "Kintamani, Besakih tour",
-          "Besakih, Tenganan tour",
-          "Besakih, Kertha Gosa, Goa Lawah",
-          "Airport transfer + Uluwatu, Kecak, dinner (10 hours)",
-          "FD tour 10 hours + dinner",
-        ],
-      },
-      fdTour10Far: {
-        title:
-          "FD Tour 10 Hours All In (4 objects or maximum 5 objects, farther area)",
-        rows: [
-          "Bedugul, Jatiluwih, Batukaru, Tanah Lot",
-          "Bedugul, Mengwi, Kedaton, Tanah Lot",
-          "Ulun Danu, Handara Gate, Banyumala, Wanagiri",
-          "Bedugul, Git Git, Tanah Lot",
-          "Lempuyang Temple, Tirta Gangga",
-          "Monkey Forest, Ubud market, Tegenungan, Kintamani, Tegalalang / swing",
-          "Bedugul, Singaraja, Pupuan",
-          "Bedugul, Singaraja, Tanah Lot / Banyumala, Wanagiri",
-          "Kintamani, Singaraja, Bedugul (circle tours) / Kintamani swing waterfall (complete)",
-          "Karangasem, East Bali tours / Lempuyang / Tirta Gangga",
-          "FD tour 10 hours all in + dinner",
-        ],
-      },
-      charter: {
-        title: "Car Charter",
-        rows: [
-          "Half day (max 6 hours)",
-          "Full day (max 8 hours)",
-          "Full day (max 10 hours)",
-          "Full day all in (max 10 hours)",
-        ],
-      },
-      roundTrip: {
-        title: "Bali Round Trip and Java Overland",
-        rows: [
-          "Overnight / Bali round trip (driver allowance included)",
-          "Java overland (driver allowance included)",
-        ],
-      },
-      largeCars: {
-        title: "Innova and Hiace With Driver",
-        rows: [
-          "Toyota Innova full day (max 10 hours)",
-          "Toyota Hiace full day (max 10 hours)",
-        ],
+    table: {
+      title: "Bali Car Rental With Driver Price List 2026",
+      intro:
+        "Valid for the Avanza, Xenia, and APV. Prices are in rupiah per car, not per person.",
+      colNo: "No",
+      colDescription: "Description",
+      colPrice: "Price 2026",
+      note: "Toyota Innova {innova} and Toyota Hiace {hiace} per full day (max 10 hours), with driver.",
+      sections: {
+        transfer: {
+          title: "Airport / Harbour Transfer (or vice versa)",
+          rows: [
+            { label: "Airport to hotel (Kuta, Legian, Seminyak)" },
+            { label: "Airport to hotel (Sanur, Canggu, Jimbaran, Nusa Dua)" },
+            { label: "Airport to hotel (Ubud, Kedewatan, Ungasan, Uluwatu)" },
+            { label: "Airport to hotel (Payangan, Tegalalang, Tanah Lot)" },
+            {
+              label:
+                "Airport to hotel (Candidasa, Padang Bai, Sidemen, Belayu, Puri Taman Sari)",
+            },
+            {
+              label:
+                "Airport to hotel (Lovina, Gilimanuk, Pemuteran, Amed, Tembok)",
+            },
+            {
+              label: "Transfer with dinner or tour with dinner",
+              value: "2x transfer price",
+            },
+          ],
+        },
+        charter: {
+          title: "Car Charter",
+          rows: [
+            { label: "Half day (max 6 hours)" },
+            { label: "Full day (max 10 hours)" },
+            { label: "Full day all in (max 10 hours)" },
+            {
+              label: "Overnight / Bali round trip (driver allowance included)",
+            },
+            { label: "Extra hour", value: "10% of the rate" },
+          ],
+        },
       },
     },
   },
@@ -431,7 +361,7 @@ export const en: Dictionary = {
       {
         question: "How Much Does a Car Rental in Bali Cost per Day?",
         answer:
-          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 450,000 per day self drive, or Rp 800,000 per full day with a driver (max 10 hours). The Toyota Hiace with a driver is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
+          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 450,000 per day self drive, or Rp 800,000 per full day with a driver (max 10 hours). The Toyota Hiace with a driver is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
       },
       {
         question: "How Do I Book?",
@@ -475,7 +405,7 @@ export const en: Dictionary = {
       {
         question: "Can I Take the Car Outside Bali?",
         answer:
-          "Self drive cars may only be used within the island of Bali. With a driver, we also offer Bali round trips and Java overland trips (driver allowance included), see the full price list.",
+          "Self drive cars may only be used within the island of Bali. With a driver, we also offer Bali round trips (driver allowance included), see the price list.",
       },
       {
         question: "Which Cars Can I Rent in Bali?",
@@ -490,7 +420,7 @@ export const en: Dictionary = {
       {
         question: "How Much Is an Avanza Rental With Driver in Bali?",
         answer:
-          "A Toyota Avanza with a driver is Rp 430,000 for 6 hours, Rp 500,000 for 8 hours, Rp 540,000 for 10 hours, and Rp 600,000 for 10 hours all in.",
+          "A Toyota Avanza with a driver is Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 10 hours all in.",
       },
       {
         question: "What Happens If There Is an Accident?",

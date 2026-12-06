@@ -23,8 +23,11 @@ export default function ModelJsonLd({
 
   const graph = [
     {
-      "@type": "Product",
+      "@type": "Service",
       "@id": `${url}#product`,
+      serviceType: "Car rental",
+      provider: { "@id": `${SITE_URL}/#business` },
+      areaServed: { "@type": "Place", name: "Bali" },
       name: h1,
       description,
       image: `${SITE_URL}${car.image}`,

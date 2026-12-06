@@ -19,7 +19,6 @@ export type Dictionary = {
     openMenu: string;
     closeMenu: string;
     language: string;
-    prices: string;
   };
   hero: { title: string; subtitle: string; imageAlt: string };
   pricelist: {
@@ -93,27 +92,24 @@ export type Dictionary = {
     intro: string;
     breadcrumb: string;
     home: string;
-    colDescription: string;
-    colPrice: string;
     notesTitle: string;
     notes: string[];
     seeAll: string;
     book: string;
     bookMessage: string;
     carsTitle: string;
-    groups: Record<
-      | "transfer"
-      | "hotel"
-      | "activity"
-      | "hdTour"
-      | "fdTour8"
-      | "fdTour10"
-      | "fdTour10Far"
-      | "charter"
-      | "roundTrip"
-      | "largeCars",
-      { title: string; rows: string[] }
-    >;
+    table: {
+      title: string;
+      intro: string;
+      colNo: string;
+      colDescription: string;
+      colPrice: string;
+      note: string;
+      sections: Record<
+        "transfer" | "charter",
+        { title: string; rows: { label: string; value?: string }[] }
+      >;
+    };
   };
   terms: { title: string; intro: string; items: string[] };
   faq: { title: string; items: { question: string; answer: string }[] };

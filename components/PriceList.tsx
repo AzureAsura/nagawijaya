@@ -2,11 +2,12 @@ import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Container from "@/components/shared/container";
+import PriceTable from "@/components/PriceTable";
 import WhatsappFloat from "@/components/shared/whatsapp-float";
 import {
   CAR_KEYS,
   CAR_SLUGS,
-  PRICE_LIST,
+  PRICE_TABLE,
   PRICE_LIST_SLUG,
   SITE_URL,
   WHATSAPP_NUMBER,
@@ -22,8 +23,6 @@ export default function PriceList({ lang }: { lang: Locale }) {
     en: `/en/${PRICE_LIST_SLUG.en}`,
     id: `/id/${PRICE_LIST_SLUG.id}`,
   };
-  const rupiah = (n: number) =>
-    `Rp ${n.toLocaleString(dict.pricelist.numberLocale)}`;
   const message = encodeURIComponent(p.bookMessage);
 
   const graph = [
@@ -33,19 +32,25 @@ export default function PriceList({ lang }: { lang: Locale }) {
       name: p.h1,
       url,
       inLanguage: lang,
-      itemListElement: PRICE_LIST.map((g) => ({
+      itemListElement: PRICE_TABLE.map((g) => ({
         "@type": "OfferCatalog",
-        name: p.groups[g.key].title,
-        itemListElement: g.prices.map((price, i) => ({
-          "@type": "Offer",
-          priceCurrency: "IDR",
-          price,
-          itemOffered: {
-            "@type": "Service",
-            name: p.groups[g.key].rows[i],
-          },
-          seller: { "@id": `${SITE_URL}/#business` },
-        })),
+        name: p.table.sections[g.key].title,
+        itemListElement: g.prices.flatMap((price, i) =>
+          price == null
+            ? []
+            : [
+                {
+                  "@type": "Offer",
+                  priceCurrency: "IDR",
+                  price,
+                  itemOffered: {
+                    "@type": "Service",
+                    name: p.table.sections[g.key].rows[i].label,
+                  },
+                  seller: { "@id": `${SITE_URL}/#business` },
+                },
+              ],
+        ),
       })),
     },
     {
@@ -99,46 +104,9 @@ export default function PriceList({ lang }: { lang: Locale }) {
             {p.intro}
           </p>
 
-          {PRICE_LIST.map((g) => (
-            <section key={g.key} className="mt-[10vw] lg:mt-[3.5vw]">
-              <h2 className="font-heading text-[5.4vw] leading-[7.2vw] text-[#161616] lg:text-[1.6vw] lg:leading-[2.2vw]">
-                {p.groups[g.key].title}
-              </h2>
-              <table className="mt-[3vw] w-full border-collapse text-left lg:mt-[1vw]">
-                <thead>
-                  <tr className="border-b border-[#161616]/40 text-[3.4vw] leading-[5vw] text-[#161616]/70 lg:text-[0.95vw] lg:leading-[1.4vw]">
-                    <th
-                      scope="col"
-                      className="py-[2vw] pr-[3vw] font-normal lg:py-[0.6vw]"
-                    >
-                      {p.colDescription}
-                    </th>
-                    <th
-                      scope="col"
-                      className="py-[2vw] text-right font-normal lg:py-[0.6vw]"
-                    >
-                      {p.colPrice}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {g.prices.map((price, i) => (
-                    <tr
-                      key={p.groups[g.key].rows[i]}
-                      className="border-b border-[#161616]/15 align-top text-[3.8vw] leading-[5.8vw] text-[#161616] lg:text-[1.05vw] lg:leading-[1.6vw]"
-                    >
-                      <td className="py-[3vw] pr-[3vw] lg:py-[0.9vw]">
-                        {p.groups[g.key].rows[i]}
-                      </td>
-                      <td className="whitespace-nowrap py-[3vw] text-right font-heading lg:py-[0.9vw]">
-                        {rupiah(price)}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </section>
-          ))}
+          <div className="mt-[8vw] lg:mt-[2.5vw]">
+            <PriceTable dict={dict} />
+          </div>
 
           <section className="mt-[12vw] rounded-[3vw] bg-[#f4f4f4] p-[6vw] lg:mt-[4vw] lg:rounded-[1.2vw] lg:p-[2.2vw]">
             <h2 className="font-heading text-[5.4vw] leading-[7.2vw] text-[#161616] lg:text-[1.6vw] lg:leading-[2.2vw]">

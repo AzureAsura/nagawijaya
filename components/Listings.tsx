@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import type { Car } from "@/constant";
-import { CAR_SLUGS, PRICE_LIST_SLUG } from "@/constant";
+import { CAR_SLUGS } from "@/constant";
 import type { Dictionary, Locale } from "@/dictionaries";
 import CardListing from "./shared/card-listing";
 import Container from "./shared/container";
@@ -52,7 +52,7 @@ export default function Listings({
                 index={i}
                 dict={dict}
                 href={`/${lang}/${CAR_SLUGS[car.key][lang]}`}
-                pricesHref={`/${lang}/${PRICE_LIST_SLUG[lang]}`}
+                pricesHref="#prices"
                 pricesLabel={
                   car.options.some(
                     (o) => o.type !== "automatic" && o.type !== "manual",
