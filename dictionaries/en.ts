@@ -57,7 +57,7 @@ export const en: Dictionary = {
       automatic: "Self Drive Automatic",
       manual: "Self Drive Manual",
       fdTour10: "Full Day (Max)",
-      fdTour10Far: "Full Day All In (Max)",
+      fdTour10Far: "Full Day (Max)",
       hdTour: "Half Day (Max)",
       fdTour: "Full Day (Max)",
     },
@@ -208,7 +208,7 @@ export const en: Dictionary = {
       avanza: {
         h1: "Toyota Avanza Rental in Bali With Driver",
         title: "Toyota Avanza Rental Bali With Driver 2026 | Naga Wijaya",
-        desc: "Rent a Toyota Avanza in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (10 hours all in). Seats {capacity}, airport pickup, WhatsApp 24/7.",
+        desc: "Rent a Toyota Avanza in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (12 hours). Seats {capacity}, airport pickup, WhatsApp 24/7.",
         intro:
           "The Toyota Avanza is a popular family MPV for getting around Bali. Book it with a driver for airport transfers, sightseeing, and full day trips around the island, without worrying about traffic, parking, or directions.",
         best: "Best for families and groups of up to {capacity} people with luggage.",
@@ -216,7 +216,7 @@ export const en: Dictionary = {
       xenia: {
         h1: "Daihatsu Xenia Rental in Bali With Driver",
         title: "Daihatsu Xenia Rental Bali With Driver 2026 | Naga Wijaya",
-        desc: "Rent a Daihatsu Xenia in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (10 hours all in). Seats {capacity}, airport pickup, WhatsApp 24/7.",
+        desc: "Rent a Daihatsu Xenia in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (12 hours). Seats {capacity}, airport pickup, WhatsApp 24/7.",
         intro:
           "The Daihatsu Xenia is a comfortable, practical MPV for exploring Bali with a local driver. It suits couples, families, and small groups who want an easy ride from the airport to the hotel and on to Ubud, Uluwatu, or Tanah Lot.",
         best: "Best for couples, families, and groups of up to {capacity} people.",
@@ -224,7 +224,7 @@ export const en: Dictionary = {
       apv: {
         h1: "Suzuki APV Rental in Bali With Driver",
         title: "Suzuki APV Rental Bali With Driver 2026 | Naga Wijaya",
-        desc: "Rent a Suzuki APV in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (10 hours all in). Seats {capacity}, airport pickup, WhatsApp 24/7.",
+        desc: "Rent a Suzuki APV in Bali with a driver: from Rp {from} (6 hours) to Rp {to} (12 hours). Seats {capacity}, airport pickup, WhatsApp 24/7.",
         intro:
           "The Suzuki APV is a roomy van-style vehicle, a good choice when your group is a little bigger or travels with more luggage. Rent it with a driver for airport pickups and day tours around Bali.",
         best: "Best for larger groups of up to {capacity} people and extra luggage.",
@@ -325,7 +325,7 @@ export const en: Dictionary = {
           rows: [
             { label: "Half day (max 6 hours)" },
             { label: "Full day (max 10 hours)" },
-            { label: "Full day all in (max 10 hours)" },
+            { label: "Full day (max 12 hours)" },
             {
               label: "Overnight / Bali round trip (driver allowance included)",
             },
@@ -361,7 +361,7 @@ export const en: Dictionary = {
       {
         question: "How Much Does a Car Rental in Bali Cost per Day?",
         answer:
-          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 10 hours all in, including fuel. For larger groups, the Toyota Innova is Rp 450,000 per day self drive, or Rp 800,000 per full day with a driver (max 10 hours). The Toyota Hiace with a driver is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
+          "Self drive rentals start from Rp 250,000 per day for a Toyota Avanza. Rentals with driver (Toyota Avanza, Daihatsu Xenia, or Suzuki APV) are Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 12 hours, including fuel. For larger groups, the Toyota Innova is Rp 450,000 per day self drive, or Rp 800,000 per full day with a driver (max 10 hours). The Toyota Hiace with a driver is Rp 1,200,000 per full day (max 10 hours). See the pricelists above.",
       },
       {
         question: "How Do I Book?",
@@ -420,7 +420,7 @@ export const en: Dictionary = {
       {
         question: "How Much Is an Avanza Rental With Driver in Bali?",
         answer:
-          "A Toyota Avanza with a driver is Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 10 hours all in.",
+          "A Toyota Avanza with a driver is Rp 400,000 for 6 hours, Rp 500,000 for 10 hours, and Rp 600,000 for 12 hours.",
       },
       {
         question: "What Happens If There Is an Accident?",

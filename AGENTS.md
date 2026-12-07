@@ -68,7 +68,7 @@ Before the final response, run one reporting pass. If candidates remain, from th
 
 ## Price list (ALWAYS follow)
 
-- The client's short price table (sheet style: No / Description / Price) lives on the home page (`#prices`) and is rendered by `components/PriceTable.tsx`. Prices are final as given by the client: no +Rp 100.000, promo column never shown, "12 hours" shown as "10 hours all in". Data: `PRICE_TABLE` in `constant/index.ts` (`null` = text value from the dictionary: "2x transfer price", "extra hour 10%"); copy: `prices.table` in the dictionaries.
-- Avanza, Xenia, APV with driver cards must match the table: Half Day (max 6 h) 400.000, Full Day (max 10 h) 500.000, Full Day all in (max 10 h) 600.000.
+- The client's short price table (sheet style: No / Description / Price) lives on the home page (`#prices`) and is rendered by `components/PriceTable.tsx`. Prices are final as given by the client: no +Rp 100.000, promo column never shown, Data: `PRICE_TABLE` in `constant/index.ts` (`null` = text value from the dictionary: "2x transfer price", "extra hour 10%"); copy: `prices.table` in the dictionaries.
+- Avanza, Xenia, APV with driver cards must match the table: Half Day (max 6 h) 400.000, Full Day (max 10 h) 500.000, Full Day (max 12 h) 600.000. Never write "all in".
 - The separate page `/[lang]/[car]` with slug `PRICE_LIST_SLUG` still exists and reuses `PriceTable`, but is not linked in the navbar.
 - Car structured data uses `Service`, never `Product` (Product triggers Google Merchant listing warnings: return policy, shipping). Do not invent return policy or shipping details.

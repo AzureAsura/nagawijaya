@@ -80,7 +80,7 @@ const en: BlogContent = {
           h: "When a driver is the better choice",
           p: [
             "A driver is usually the better choice for airport pickups after a long flight, for full day trips that cover several far apart places, for families with children or older relatives, and for first time visitors who do not know the roads.",
-            "Our with driver rates are listed per car on the site, for example 6, 8 or 10 hours, so you can match the plan to your day.",
+            "Our with driver rates are listed per car on the site, for example 6, 10 or 12 hours, so you can match the plan to your day.",
           ],
         },
         {
@@ -177,7 +177,7 @@ const en: BlogContent = {
         {
           h: "Why a driver helps",
           p: [
-            "A driver stays with the car, so you can get out at each stop without searching for parking, and can adjust the order if there is a traffic jam. Choose 8 or 10 hours for the long days. Message us your dates and we will confirm availability.",
+            "A driver stays with the car, so you can get out at each stop without searching for parking, and can adjust the order if there is a traffic jam. Choose 10 or 12 hours for the long days. Message us your dates and we will confirm availability.",
           ],
         },
       ],
@@ -334,7 +334,7 @@ const id: BlogContent = {
           h: "Kapan dengan sopir lebih baik",
           p: [
             "Dengan sopir biasanya lebih baik untuk jemputan bandara setelah penerbangan panjang, perjalanan sehari penuh ke beberapa tempat yang berjauhan, keluarga dengan anak atau orang tua, dan wisatawan yang baru pertama ke Bali.",
-            "Tarif dengan sopir kami tercantum per mobil di situs, misalnya 6, 8, atau 10 jam, sehingga bisa disesuaikan dengan rencana Anda.",
+            "Tarif dengan sopir kami tercantum per mobil di situs, misalnya 6, 10, atau 12 jam, sehingga bisa disesuaikan dengan rencana Anda.",
           ],
         },
         {
@@ -432,7 +432,7 @@ const id: BlogContent = {
         {
           h: "Kenapa pakai sopir",
           p: [
-            "Sopir menunggu di mobil, jadi Anda bisa turun di tiap perhentian tanpa mencari parkir, dan urutan bisa diubah kalau macet. Pilih paket 8 atau 10 jam untuk hari yang panjang. Kirim tanggal Anda dan kami konfirmasi ketersediaan.",
+            "Sopir menunggu di mobil, jadi Anda bisa turun di tiap perhentian tanpa mencari parkir, dan urutan bisa diubah kalau macet. Pilih paket 10 atau 12 jam untuk hari yang panjang. Kirim tanggal Anda dan kami konfirmasi ketersediaan.",
           ],
         },
       ],

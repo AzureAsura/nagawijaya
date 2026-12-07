@@ -52,7 +52,7 @@ function ratesFor(key: CarKey, lang: Locale) {
     list: car.options
       .map(
         (o) =>
-          `Rp ${fmt(o.price)} (${dict.pricelist.hours.replace("{n}", String(o.hours))}${o.type === "fdTour10Far" ? ", All In" : ""})`,
+          `Rp ${fmt(o.price)} (${dict.pricelist.hours.replace("{n}", String(o.hours))})`,
       )
       .join(", "),
   };

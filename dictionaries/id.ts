@@ -61,7 +61,7 @@ export const id: Dictionary = {
       automatic: "Lepas Kunci Matic",
       manual: "Lepas Kunci Manual",
       fdTour10: "Full Day (Maks)",
-      fdTour10Far: "Full Day All In (Maks)",
+      fdTour10Far: "Full Day (Maks)",
       hdTour: "Half Day (Maks)",
       fdTour: "Full Day (Maks)",
     },
@@ -212,7 +212,7 @@ export const id: Dictionary = {
       avanza: {
         h1: "Sewa Mobil Avanza di Bali dengan Sopir",
         title: "Sewa Avanza Bali dengan Sopir/Supir 2026 | Naga Wijaya",
-        desc: "Sewa Toyota Avanza di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (10 jam all in). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
+        desc: "Sewa Toyota Avanza di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (12 jam). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
         intro:
           "Toyota Avanza adalah MPV keluarga yang populer untuk berkeliling Bali. Sewa dengan sopir untuk antar jemput bandara, wisata, dan perjalanan sehari penuh, tanpa pusing soal macet, parkir, atau arah jalan.",
         best: "Cocok untuk keluarga dan rombongan hingga {capacity} orang beserta bagasi.",
@@ -220,7 +220,7 @@ export const id: Dictionary = {
       xenia: {
         h1: "Sewa Mobil Daihatsu Xenia di Bali dengan Sopir",
         title: "Sewa Xenia Bali dengan Sopir/Supir 2026 | Naga Wijaya",
-        desc: "Sewa Daihatsu Xenia di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (10 jam all in). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
+        desc: "Sewa Daihatsu Xenia di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (12 jam). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
         intro:
           "Daihatsu Xenia adalah MPV yang nyaman dan praktis untuk menjelajah Bali bersama sopir lokal. Cocok untuk pasangan, keluarga, dan rombongan kecil yang ingin perjalanan mudah dari bandara ke hotel, lalu ke Ubud, Uluwatu, atau Tanah Lot.",
         best: "Cocok untuk pasangan, keluarga, dan rombongan hingga {capacity} orang.",
@@ -228,7 +228,7 @@ export const id: Dictionary = {
       apv: {
         h1: "Sewa Mobil Suzuki APV di Bali dengan Sopir",
         title: "Sewa APV Bali dengan Sopir/Supir 2026 | Naga Wijaya",
-        desc: "Sewa Suzuki APV di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (10 jam all in). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
+        desc: "Sewa Suzuki APV di Bali dengan sopir: Rp {from} (6 jam) sampai Rp {to} (12 jam). Muat {capacity} orang, antar jemput bandara, WhatsApp 24 jam.",
         intro:
           "Suzuki APV adalah mobil model van yang lega, pilihan tepat saat rombongan Anda lebih besar atau membawa banyak bagasi. Sewa dengan sopir untuk penjemputan bandara dan tur sehari di Bali.",
         best: "Cocok untuk rombongan besar hingga {capacity} orang dan bagasi tambahan.",
@@ -329,7 +329,7 @@ export const id: Dictionary = {
           rows: [
             { label: "Half day (maks 6 jam)" },
             { label: "Full day (maks 10 jam)" },
-            { label: "Full day all in (maks 10 jam)" },
+            { label: "Full day (maks 12 jam)" },
             {
               label:
                 "Overnight / Bali round trip (sudah termasuk tunjangan sopir)",
@@ -366,7 +366,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Mobil di Bali per Hari?",
         answer:
-          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova lepas kunci Rp 450.000 per hari, atau dengan sopir Rp 800.000 per full day (maks 10 jam). Toyota Hiace dengan sopir Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
+          "Sewa mobil lepas kunci mulai dari Rp 250.000 per hari untuk Toyota Avanza. Sewa dengan sopir (Toyota Avanza, Daihatsu Xenia, atau Suzuki APV) Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 12 jam, sudah termasuk BBM. Untuk rombongan lebih besar, Toyota Innova lepas kunci Rp 450.000 per hari, atau dengan sopir Rp 800.000 per full day (maks 10 jam). Toyota Hiace dengan sopir Rp 1.200.000 per full day (maks 10 jam). Lihat daftar harga di atas.",
       },
       {
         question: "Bagaimana Cara Memesan?",
@@ -425,7 +425,7 @@ export const id: Dictionary = {
       {
         question: "Berapa Harga Sewa Avanza dengan Sopir di Bali?",
         answer:
-          "Toyota Avanza dengan sopir Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 10 jam all in.",
+          "Toyota Avanza dengan sopir Rp 400.000 untuk 6 jam, Rp 500.000 untuk 10 jam, dan Rp 600.000 untuk 12 jam.",
       },
       {
         question: "Bagaimana Jika Terjadi Kecelakaan?",

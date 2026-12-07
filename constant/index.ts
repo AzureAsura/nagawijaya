@@ -107,7 +107,7 @@ export const SELF_DRIVE_CARS: Car[] = [
 const CHARTER = [
   { type: "hdTour", price: 400000, hours: 6 },
   { type: "fdTour", price: 500000, hours: 10 },
-  { type: "fdTour10Far", price: 600000, hours: 10 },
+  { type: "fdTour10Far", price: 600000, hours: 12 },
 ] as const;
 
 export const WITH_DRIVER_CARS: Car[] = [
